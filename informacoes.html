@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Informações & FAQ | Wyndham Natal Pitangui</title>
+  <meta name="description" content="Perguntas frequentes sobre o Wyndham Natal Pitangui: horários de check-in e check-out, Restaurante Acquarela, estacionamento, política de pets, formas de pagamento e pontos turísticos." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Afacad:wght@400;500;600;700&family=Figtree:wght@400;500;600;700&family=Inter:wght@400;500;600&family=Kaushan+Script&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: "#006DB7",
+            primaryDark: "#004E89",
+            teal: "#0097B2",
+            accent: "#FFAA0D",
+            bodyBg: "#EDF9FC",
+            paleAqua: "#D7EEF4",
+            eggshell: "#FFF8EB",
+            body: "#2C5364",
+            dark: "#06283D",
+          },
+          fontFamily: {
+            display: ['"Kaushan Script"', "cursive"],
+            title: ['"Afacad"', "sans-serif"],
+            sans: ['"Figtree"', "sans-serif"],
+          },
+        },
+      },
+    };
+  </script>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body class="bg-bodyBg text-body antialiased">
+
+  <!-- INNER HEADER -->
+  <header class="site-header-inner py-3.5">
+    <div class="max-w-7xl mx-auto px-5 lg:px-8 flex items-center justify-between gap-4">
+      <a href="index.html" class="flex items-center gap-3 shrink-0">
+        <span class="w-10 h-10 rounded-2xl bg-primary text-accent text-xl font-bold flex items-center justify-center shadow-sm">W</span>
+        <div class="leading-tight">
+          <span class="block font-title text-xl lg:text-2xl font-bold tracking-wider text-primary">WYNDHAM</span>
+          <span class="block text-[10px] tracking-[0.22em] uppercase text-teal">Natal Pitangui Praia</span>
+        </div>
+      </a>
+      <nav class="hidden xl:flex items-center gap-6">
+        <a href="index.html" class="font-title text-[17px] font-medium text-dark hover:text-primary transition">Home</a>
+        <a href="o-hotel.html" class="font-title text-[17px] font-medium text-dark hover:text-primary transition">O Hotel</a>
+        <a href="acomodacoes.html" class="font-title text-[17px] font-medium text-dark hover:text-primary transition">Acomodações</a>
+        <a href="gastronomia.html" class="font-title text-[17px] font-medium text-dark hover:text-primary transition">Gastronomia</a>
+        <a href="eventos.html" class="font-title text-[17px] font-medium text-dark hover:text-primary transition">Eventos</a>
+        <a href="destino.html" class="font-title text-[17px] font-medium text-dark hover:text-primary transition">Destino</a>
+        <a href="galeria.html" class="font-title text-[17px] font-medium text-dark hover:text-primary transition">Galeria</a>
+        <a href="informacoes.html" class="font-title text-[17px] font-bold text-primary">Informações</a>
+        <a href="contato.html" class="font-title text-[17px] font-medium text-dark hover:text-primary transition">Contato</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <a href="https://reservas.wyndhamnatalpitangui.com/" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex site-button butn-bg-shape !py-2.5 !px-6 !text-base">
+          <i class="fa-solid fa-calendar-check text-sm"></i> Reservar
+        </a>
+        <button type="button" data-drawer-open aria-label="Abrir menu" class="xl:hidden w-11 h-11 rounded-full bg-paleAqua text-primary flex items-center justify-center">
+          <i class="fa-solid fa-bars text-lg"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div id="mobile-drawer-backdrop" class="fixed inset-0 bg-dark/60 backdrop-blur-sm z-50 hidden"></div>
+  <aside id="mobile-drawer" class="fixed top-0 right-0 h-full w-80 max-w-[85vw] bg-white z-50 translate-x-full transition-transform duration-300 shadow-2xl flex flex-col">
+    <div class="p-6 bg-primary text-white flex items-center justify-between">
+      <div><span class="block font-title text-xl font-bold tracking-wider">WYNDHAM</span><span class="block text-[10px] tracking-[0.22em] uppercase text-paleAqua">Natal Pitangui Praia</span></div>
+      <button type="button" data-drawer-close aria-label="Fechar menu" class="w-9 h-9 rounded-full bg-white/15 flex items-center justify-center"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <nav class="p-6 flex-1 overflow-y-auto space-y-2">
+      <a href="index.html" class="block px-4 py-2.5 rounded-xl hover:bg-paleAqua/40 text-dark font-medium">Home</a>
+      <a href="o-hotel.html" class="block px-4 py-2.5 rounded-xl hover:bg-paleAqua/40 text-dark font-medium">O Hotel</a>
+      <a href="acomodacoes.html" class="block px-4 py-2.5 rounded-xl hover:bg-paleAqua/40 text-dark font-medium">Acomodações</a>
+      <a href="gastronomia.html" class="block px-4 py-2.5 rounded-xl hover:bg-paleAqua/40 text-dark font-medium">Gastronomia</a>
+      <a href="eventos.html" class="block px-4 py-2.5 rounded-xl hover:bg-paleAqua/40 text-dark font-medium">Eventos</a>
+      <a href="destino.html" class="block px-4 py-2.5 rounded-xl hover:bg-paleAqua/40 text-dark font-medium">Destino</a>
+      <a href="galeria.html" class="block px-4 py-2.5 rounded-xl hover:bg-paleAqua/40 text-dark font-medium">Galeria</a>
+      <a href="informacoes.html" class="block px-4 py-2.5 rounded-xl bg-paleAqua/60 text-primary font-semibold">Informações & FAQ</a>
+      <a href="contato.html" class="block px-4 py-2.5 rounded-xl hover:bg-paleAqua/40 text-dark font-medium">Contato</a>
+    </nav>
+    <div class="p-6 border-t border-primary/10 bg-eggshell">
+      <a href="https://reservas.wyndhamnatalpitangui.com/" target="_blank" rel="noopener noreferrer" class="site-button butn-bg-shape w-full !py-2.5">Reservar Agora</a>
+    </div>
+  </aside>
+
+  <!-- INNER BANNER -->
+  <section class="inner-banner py-16 lg:py-22 text-center">
+    <div class="relative z-10 max-w-4xl mx-auto px-5">
+      <p class="font-display text-2xl text-teal mb-1">Tudo o que você precisa saber</p>
+      <h1 class="font-title text-5xl sm:text-6xl font-bold text-primary">Informações & FAQ</h1>
+      <div class="mt-4 inline-flex items-center gap-2.5 px-5 py-2 rounded-full bg-white/80 border border-primary/15 text-sm font-semibold text-primary shadow-sm">
+        <a href="index.html" class="hover:text-accent transition">Home</a>
+        <span class="text-accent">—</span>
+        <span>Informações</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ 5/7 SPLIT LAYOUT (Travlla faq.html) -->
+  <section class="py-16 lg:py-24">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="grid lg:grid-cols-12 gap-10 items-start">
+
+        <!-- Left 5 Cols: Heading + Media + Frosted Glass Quote Badge -->
+        <div class="lg:col-span-5 space-y-6">
+          <div>
+            <p class="font-display text-2xl text-teal">Dúvidas frequentes</p>
+            <h2 class="font-title text-4xl sm:text-5xl font-bold text-primary mt-1">
+              Respostas para sua <span class="text-accent">Estadia.</span>
+            </h2>
+          </div>
+
+          <div class="relative pb-10">
+            <div class="rounded-[30px] overflow-hidden shadow-xl h-80">
+              <img src="assets/images/lazer-piscina.jpg" alt="Área de lazer Wyndham Natal Pitangui" class="w-full h-full object-cover" />
+            </div>
+            <!-- Frosted Glass Highlight Card (Travlla FAQ signature) -->
+            <div class="mx-4 -mt-14 relative z-10 bg-white/85 backdrop-blur-lg border-[5px] border-accent/40 rounded-3xl p-6 shadow-2xl">
+              <p class="font-title font-bold text-primary text-lg">Ainda tem alguma dúvida?</p>
+              <p class="text-xs text-body mt-1">Nossa recepção e central de reservas atendem todos os dias para ajudar no planejamento da sua viagem.</p>
+              <a href="https://wa.me/5584981301521" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-sm font-bold text-primary hover:text-accent mt-3 transition">
+                <i class="fa-brands fa-whatsapp text-[#25D366] text-base"></i> Falar no WhatsApp (84) 98130-1521
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right 7 Cols: Numbered Accordion Card -->
+        <div class="lg:col-span-7">
+          <div class="border-[6px] border-primary/15 rounded-[30px] bg-white p-5 sm:p-8 shadow-xl divide-y divide-primary/15">
+
+            <!-- FAQ 01 -->
+            <div data-faq-item class="py-5 first:pt-1">
+              <button type="button" data-faq-trigger class="w-full flex items-center justify-between gap-4 text-left">
+                <span class="font-title text-xl sm:text-2xl font-bold text-primary">
+                  <span class="text-accent mr-2">01 —</span> Qual o horário de check-in e check-out?
+                </span>
+                <i data-faq-icon class="fa-solid fa-chevron-right text-primary rotate-90 text-[#FFAA0D] transition-transform duration-300 shrink-0"></i>
+              </button>
+              <div data-faq-content class="pt-3 pr-6 text-sm text-body leading-relaxed">
+                O <strong>check-in</strong> é realizado a partir das <strong>14h</strong> e o <strong>check-out</strong> até as <strong>12h</strong>. Nossa recepção funciona 24 horas para auxiliar em sua chegada ou partida.
+              </div>
+            </div>
+
+            <!-- FAQ 02 -->
+            <div data-faq-item class="py-5">
+              <button type="button" data-faq-trigger class="w-full flex items-center justify-between gap-4 text-left">
+                <span class="font-title text-xl sm:text-2xl font-bold text-primary">
+                  <span class="text-accent mr-2">02 —</span> Quais os horários do Restaurante Acquarela?
+                </span>
+                <i data-faq-icon class="fa-solid fa-chevron-right text-primary transition-transform duration-300 shrink-0"></i>
+              </button>
+              <div data-faq-content class="hidden pt-3 pr-6 text-sm text-body leading-relaxed">
+                O Restaurante Acquarela (Av. Rocco Rosso, S/N) é aberto tanto para hóspedes quanto para visitantes:
+                <ul class="mt-2 space-y-1 list-disc list-inside">
+                  <li><strong>Café da manhã:</strong> 07h às 10h30</li>
+                  <li><strong>Almoço:</strong> 12h30 às 15h</li>
+                  <li><strong>Jantar:</strong> 19h30 às 22h</li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- FAQ 03 -->
+            <div data-faq-item class="py-5">
+              <button type="button" data-faq-trigger class="w-full flex items-center justify-between gap-4 text-left">
+                <span class="font-title text-xl sm:text-2xl font-bold text-primary">
+                  <span class="text-accent mr-2">03 —</span> Quais formas de pagamento são aceitas?
+                </span>
+                <i data-faq-icon class="fa-solid fa-chevron-right text-primary transition-transform duration-300 shrink-0"></i>
+              </button>
+              <div data-faq-content class="hidden pt-3 pr-6 text-sm text-body leading-relaxed">
+                Aceitamos os principais cartões de crédito (Visa, Mastercard, Amex e outros), dinheiro, transferências bancárias e <strong>Pix</strong>.
+              </div>
+            </div>
+
+            <!-- FAQ 04 -->
+            <div data-faq-item class="py-5">
+              <button type="button" data-faq-trigger class="w-full flex items-center justify-between gap-4 text-left">
+                <span class="font-title text-xl sm:text-2xl font-bold text-primary">
+                  <span class="text-accent mr-2">04 —</span> O hotel possui estacionamento?
+                </span>
+                <i data-faq-icon class="fa-solid fa-chevron-right text-primary transition-transform duration-300 shrink-0"></i>
+              </button>
+              <div data-faq-content class="hidden pt-3 pr-6 text-sm text-body leading-relaxed">
+                Sim! O estacionamento é <strong>gratuito para hóspedes</strong>, sujeito à disponibilidade de vagas no local.
+              </div>
+            </div>
+
+            <!-- FAQ 05 -->
+            <div data-faq-item class="py-5">
+              <button type="button" data-faq-trigger class="w-full flex items-center justify-between gap-4 text-left">
+                <span class="font-title text-xl sm:text-2xl font-bold text-primary">
+                  <span class="text-accent mr-2">05 —</span> O hotel aceita animais de estimação (pets)?
+                </span>
+                <i data-faq-icon class="fa-solid fa-chevron-right text-primary transition-transform duration-300 shrink-0"></i>
+              </button>
+              <div data-faq-content class="hidden pt-3 pr-6 text-sm text-body leading-relaxed">
+                No momento, o Wyndham Natal Pitangui Praia <strong>não aceita pets</strong>.
+              </div>
+            </div>
+
+            <!-- FAQ 06 -->
+            <div data-faq-item class="py-5 last:pb-1">
+              <button type="button" data-faq-trigger class="w-full flex items-center justify-between gap-4 text-left">
+                <span class="font-title text-xl sm:text-2xl font-bold text-primary">
+                  <span class="text-accent mr-2">06 —</span> Quais os principais pontos turísticos próximos?
+                </span>
+                <i data-faq-icon class="fa-solid fa-chevron-right text-primary transition-transform duration-300 shrink-0"></i>
+              </button>
+              <div data-faq-content class="hidden pt-3 pr-6 text-sm text-body leading-relaxed">
+                Estamos estrategicamente localizados perto da <strong>Lagoa de Pitangui</strong>, <strong>Praia de Pitangui</strong>, <strong>Praia e Dunas de Genipabu</strong>, <strong>Praia de Maracajaú</strong>, <strong>Praia de Perobas</strong> e <strong>Praia de São Miguel do Gostoso</strong>.
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-eggshell text-primary border-t border-primary/15 pt-12 pb-8">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-body">
+      <p>© 2026 Wyndham Natal Pitangui Praia · WHR HOTELARIA SPE LTDA - CNPJ 37.352.869/0003-77</p>
+      <div class="flex gap-4 font-semibold text-primary">
+        <a href="acomodacoes.html" class="hover:text-accent">Acomodações</a>
+        <a href="gastronomia.html" class="hover:text-accent">Gastronomia</a>
+        <a href="contato.html" class="hover:text-accent">Contato</a>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/5584981301521" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"
+     class="fixed bottom-6 right-6 z-40 w-14 h-14 rounded-full bg-[#25D366] text-white shadow-2xl flex items-center justify-center text-2xl hover:scale-110 transition">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

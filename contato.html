@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contato | Wyndham Natal Pitangui | Extremoz - RN</title>
+  <meta name="description" content="Fale com o Wyndham Natal Pitangui: telefone (84) 3190-0109, WhatsApp (84) 98130-1521, e-mail reservas@wyndhamnatalpitangui.com e localização na Praia de Pitangui." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Afacad:wght@400;500;600;700&family=Figtree:wght@400;500;600;700&family=Inter:wght@400;500;600&family=Kaushan+Script&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: "#006DB7",
+            primaryDark: "#004E89",
+            teal: "#0097B2",
+            accent: "#FFAA0D",
+            bodyBg: "#EDF9FC",
+            paleAqua: "#D7EEF4",
+            eggshell: "#FFF8EB",
+            body: "#2C5364",
+            dark: "#06283D",
+          },
+          fontFamily: {
+            display: ['"Kaushan Script"', "cursive"],
+            title: ['"Afacad"', "sans-serif"],
+            sans: ['"Figtree"', "sans-serif"],
+          },
+        },
+      },
+    };
+  </script>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body class="bg-bodyBg text-body antialiased">
+
+  <!-- INNER HEADER -->
+  <header class="site-header-inner py-3.5">
+    <div class="max-w-7xl mx-auto px-5 lg:px-8 flex items-center justify-between gap-4">
+      <a href="index.html" class="flex items-center gap-3 shrink-0">
+        <span class="w-10 h-10 rounded-2xl bg-primary text-accent text-xl font-bold flex items-center justify-center shadow-sm">W</span>
+        <div class="leading-tight">
+          <span class="block font-title text-xl lg:text-2xl font-bold tracking-wider text-primary">WYNDHAM</span>
+          <span class="block text-[10px] tracking-[0.22em] uppercase text-teal">Natal Pitangui Praia</span>
+        </div>
+      </a>
+      <nav class="hidden xl:flex items-center gap-6">
+        <a href="index.html" class="font-title text-[17px] font-medium text-dark hover:text-primary transition">Home</a>
+        <a href="o-hotel.html" class="font-title text-[17px] font-medium text-dark hover:text-primary transition">O Hotel</a>
+        <a href="acomodacoes.html" class="font-title text-[17px] font-medium text-dark hover:text-primary transition">Acomodações</a>
+        <a href="gastronomia.html" class="font-title text-[17px] font-medium text-dark hover:text-primary transition">Gastronomia</a>
+        <a href="eventos.html" class="font-title text-[17px] font-medium text-dark hover:text-primary transition">Eventos</a>
+        <a href="destino.html" class="font-title text-[17px] font-medium text-dark hover:text-primary transition">Destino</a>
+        <a href="galeria.html" class="font-title text-[17px] font-medium text-dark hover:text-primary transition">Galeria</a>
+        <a href="informacoes.html" class="font-title text-[17px] font-medium text-dark hover:text-primary transition">Informações</a>
+        <a href="contato.html" class="font-title text-[17px] font-bold text-primary">Contato</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <a href="https://reservas.wyndhamnatalpitangui.com/" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex site-button butn-bg-shape !py-2.5 !px-6 !text-base">
+          <i class="fa-solid fa-calendar-check text-sm"></i> Reservar
+        </a>
+        <button type="button" data-drawer-open aria-label="Abrir menu" class="xl:hidden w-11 h-11 rounded-full bg-paleAqua text-primary flex items-center justify-center">
+          <i class="fa-solid fa-bars text-lg"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div id="mobile-drawer-backdrop" class="fixed inset-0 bg-dark/60 backdrop-blur-sm z-50 hidden"></div>
+  <aside id="mobile-drawer" class="fixed top-0 right-0 h-full w-80 max-w-[85vw] bg-white z-50 translate-x-full transition-transform duration-300 shadow-2xl flex flex-col">
+    <div class="p-6 bg-primary text-white flex items-center justify-between">
+      <div><span class="block font-title text-xl font-bold tracking-wider">WYNDHAM</span><span class="block text-[10px] tracking-[0.22em] uppercase text-paleAqua">Natal Pitangui Praia</span></div>
+      <button type="button" data-drawer-close aria-label="Fechar menu" class="w-9 h-9 rounded-full bg-white/15 flex items-center justify-center"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <nav class="p-6 flex-1 overflow-y-auto space-y-2">
+      <a href="index.html" class="block px-4 py-2.5 rounded-xl hover:bg-paleAqua/40 text-dark font-medium">Home</a>
+      <a href="o-hotel.html" class="block px-4 py-2.5 rounded-xl hover:bg-paleAqua/40 text-dark font-medium">O Hotel</a>
+      <a href="acomodacoes.html" class="block px-4 py-2.5 rounded-xl hover:bg-paleAqua/40 text-dark font-medium">Acomodações</a>
+      <a href="gastronomia.html" class="block px-4 py-2.5 rounded-xl hover:bg-paleAqua/40 text-dark font-medium">Gastronomia</a>
+      <a href="eventos.html" class="block px-4 py-2.5 rounded-xl hover:bg-paleAqua/40 text-dark font-medium">Eventos</a>
+      <a href="destino.html" class="block px-4 py-2.5 rounded-xl hover:bg-paleAqua/40 text-dark font-medium">Destino</a>
+      <a href="galeria.html" class="block px-4 py-2.5 rounded-xl hover:bg-paleAqua/40 text-dark font-medium">Galeria</a>
+      <a href="informacoes.html" class="block px-4 py-2.5 rounded-xl hover:bg-paleAqua/40 text-dark font-medium">Informações & FAQ</a>
+      <a href="contato.html" class="block px-4 py-2.5 rounded-xl bg-paleAqua/60 text-primary font-semibold">Contato</a>
+    </nav>
+    <div class="p-6 border-t border-primary/10 bg-eggshell">
+      <a href="https://reservas.wyndhamnatalpitangui.com/" target="_blank" rel="noopener noreferrer" class="site-button butn-bg-shape w-full !py-2.5">Reservar Agora</a>
+    </div>
+  </aside>
+
+  <!-- INNER BANNER -->
+  <section class="inner-banner py-16 lg:py-22 text-center">
+    <div class="relative z-10 max-w-4xl mx-auto px-5">
+      <p class="font-display text-2xl text-teal mb-1">Como podemos te ajudar?</p>
+      <h1 class="font-title text-5xl sm:text-6xl font-bold text-primary">Fale Conosco</h1>
+      <div class="mt-4 inline-flex items-center gap-2.5 px-5 py-2 rounded-full bg-white/80 border border-primary/15 text-sm font-semibold text-primary shadow-sm">
+        <a href="index.html" class="hover:text-accent transition">Home</a>
+        <span class="text-accent">—</span>
+        <span>Contato</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ELEVATED OUTER CARD (Travlla contact.html Signature Layout) -->
+  <section class="py-14 lg:py-20 px-4 sm:px-6">
+    <div class="max-w-7xl mx-auto bg-white rounded-[36px] lg:rounded-[52px] p-5 sm:p-10 lg:p-14" style="box-shadow: var(--shadow-contact);">
+
+      <!-- Top Rounded Google Maps Embed -->
+      <div class="rounded-[28px] overflow-hidden h-[300px] sm:h-[380px] mb-12 border border-primary/10 shadow-md">
+        <iframe
+          title="Mapa Wyndham Natal Pitangui Praia"
+          src="https://www.google.com/maps?q=Wyndham+Natal+Pitangui,+Av.+Rocco+Rosso,+Extremoz+-+RN&output=embed"
+          class="w-full h-full border-0"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+
+      <!-- Bottom 2-Col Split: Warm Cream Form + Double-Circle Contact Details -->
+      <div class="grid lg:grid-cols-12 gap-10 items-start">
+
+        <!-- Left: Warm Cream Form Card -->
+        <div class="lg:col-span-6 bg-eggshell rounded-[30px] p-7 sm:p-10">
+          <h2 class="font-title text-3xl sm:text-4xl font-bold text-primary">
+            Envie uma <span class="text-accent">Mensagem</span>
+          </h2>
+          <p class="text-sm text-body mt-2 mb-6">
+            Preencha os campos abaixo e nossa equipe responderá o mais breve possível.
+          </p>
+
+          <form data-feedback-form class="space-y-4">
+            <input type="text" required placeholder="Seu nome completo" class="floating-input" />
+            <div class="grid sm:grid-cols-2 gap-4">
+              <input type="email" required placeholder="Seu e-mail" class="floating-input" />
+              <input type="tel" required placeholder="Telefone / WhatsApp" class="floating-input" />
+            </div>
+            <input type="text" required placeholder="Assunto (Reserva, Evento, Day Use, Dúvida...)" class="floating-input" />
+            <textarea rows="4" required placeholder="Escreva sua mensagem..." class="floating-textarea"></textarea>
+
+            <label class="flex items-start gap-2.5 text-xs text-body pt-1 cursor-pointer">
+              <input type="checkbox" required class="mt-0.5 w-4 h-4 accent-[#006DB7]" />
+              <span>Ao marcar, concordo em compartilhar meus dados para retorno da equipe do Wyndham Natal Pitangui.</span>
+            </label>
+
+            <div class="pt-2">
+              <button type="submit" class="site-button butn-bg-shape w-full sm:w-auto">
+                Enviar Mensagem <i class="fa-solid fa-paper-plane text-sm"></i>
+              </button>
+            </div>
+
+            <div data-form-status class="hidden p-4 rounded-2xl bg-primary/10 text-primary text-sm font-semibold">
+              <i class="fa-solid fa-circle-check text-teal mr-2"></i> Mensagem enviada com sucesso! Nossa equipe entrará em contato em breve.
+            </div>
+          </form>
+        </div>
+
+        <!-- Right: Double-Circle Contact Info Rows (Travlla Signature) -->
+        <div class="lg:col-span-6 lg:pl-6 space-y-7 pt-2">
+          <div>
+            <p class="font-display text-2xl text-teal">Atendimento direto</p>
+            <h2 class="font-title text-3xl sm:text-4xl font-bold text-primary">Detalhes de Contato</h2>
+          </div>
+
+          <!-- Row 1: Telefone & WhatsApp -->
+          <div class="flex items-center gap-5">
+            <div class="w-20 h-20 shrink-0 rounded-full bg-primary/20 flex items-center justify-center">
+              <div class="w-14 h-14 rounded-full bg-white shadow-md text-primary text-xl flex items-center justify-center">
+                <i class="fa-solid fa-phone-volume"></i>
+              </div>
+            </div>
+            <div>
+              <p class="text-xs font-bold uppercase tracking-wider text-teal">Telefone & WhatsApp</p>
+              <a href="tel:+558431900109" class="block font-title text-2xl font-bold text-primary hover:text-accent transition">(84) 3190-0109</a>
+              <a href="https://wa.me/5584981301521" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-sm font-semibold text-teal hover:text-primary mt-0.5">
+                <i class="fa-brands fa-whatsapp text-[#25D366]"></i> (84) 98130-1521 (WhatsApp Reservas)
+              </a>
+            </div>
+          </div>
+
+          <!-- Row 2: E-mail -->
+          <div class="flex items-center gap-5">
+            <div class="w-20 h-20 shrink-0 rounded-full bg-teal/20 flex items-center justify-center">
+              <div class="w-14 h-14 rounded-full bg-white shadow-md text-teal text-xl flex items-center justify-center">
+                <i class="fa-solid fa-envelope-open-text"></i>
+              </div>
+            </div>
+            <div>
+              <p class="text-xs font-bold uppercase tracking-wider text-teal">E-mail de Reservas</p>
+              <a href="mailto:reservas@wyndhamnatalpitangui.com" class="block font-title text-xl sm:text-2xl font-bold text-primary hover:text-accent transition break-all">
+                reservas@wyndhamnatalpitangui.com
+              </a>
+            </div>
+          </div>
+
+          <!-- Row 3: Endereço -->
+          <div class="flex items-center gap-5">
+            <div class="w-20 h-20 shrink-0 rounded-full bg-accent/25 flex items-center justify-center">
+              <div class="w-14 h-14 rounded-full bg-white shadow-md text-accent text-xl flex items-center justify-center">
+                <i class="fa-solid fa-location-dot"></i>
+              </div>
+            </div>
+            <div>
+              <p class="text-xs font-bold uppercase tracking-wider text-teal">Endereço Oficial</p>
+              <p class="font-title text-xl sm:text-2xl font-bold text-primary leading-snug">
+                Av. Rocco Rosso, S/N — Praia de Pitangui
+              </p>
+              <p class="text-sm text-body">Extremoz - RN · CEP 59575-000</p>
+              <a href="https://maps.app.goo.gl/FMpUsZujwagnY1Wr7" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-bold text-primary hover:text-accent mt-1">
+                Abrir no Google Maps <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Razão Social -->
+          <div class="pt-4 border-t border-primary/15 text-xs text-slate-500">
+            <strong class="text-primary">WHR HOTELARIA SPE LTDA</strong> · CNPJ: 37.352.869/0003-77 · Instagram: <a href="https://www.instagram.com/wyndhamnatal/" target="_blank" rel="noopener noreferrer" class="text-primary font-semibold hover:underline">@wyndhamnatal</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-eggshell text-primary border-t border-primary/15 pt-12 pb-8">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-body">
+      <p>© 2026 Wyndham Natal Pitangui Praia · Todos os direitos reservados.</p>
+      <div class="flex gap-4 font-semibold text-primary">
+        <a href="index.html" class="hover:text-accent">Home</a>
+        <a href="acomodacoes.html" class="hover:text-accent">Acomodações</a>
+        <a href="informacoes.html" class="hover:text-accent">FAQ</a>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/5584981301521" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"
+     class="fixed bottom-6 right-6 z-40 w-14 h-14 rounded-full bg-[#25D366] text-white shadow-2xl flex items-center justify-center text-2xl hover:scale-110 transition">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

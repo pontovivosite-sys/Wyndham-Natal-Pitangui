@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Acomodações | Wyndham Natal Pitangui | Quartos e Suítes</title>
+  <meta name="description" content="Conheça as 7 categorias de quartos e suítes do Wyndham Natal Pitangui: Suíte Deluxe Vista Mar, Superior Vista Mar, Vista Piscina, Vista Pátio e opções acessíveis PCD." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Afacad:wght@400;500;600;700&family=Figtree:wght@400;500;600;700&family=Inter:wght@400;500;600&family=Kaushan+Script&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: "#006DB7",
+            primaryDark: "#004E89",
+            teal: "#0097B2",
+            accent: "#FFAA0D",
+            bodyBg: "#EDF9FC",
+            paleAqua: "#D7EEF4",
+            eggshell: "#FFF8EB",
+            body: "#2C5364",
+            dark: "#06283D",
+          },
+          fontFamily: {
+            display: ['"Kaushan Script"', "cursive"],
+            title: ['"Afacad"', "sans-serif"],
+            sans: ['"Figtree"', "sans-serif"],
+          },
+        },
+      },
+    };
+  </script>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body class="bg-bodyBg text-body antialiased">
+
+  <!-- INNER HEADER -->
+  <header class="site-header-inner py-3.5">
+    <div class="max-w-7xl mx-auto px-5 lg:px-8 flex items-center justify-between gap-4">
+      <a href="index.html" class="flex items-center gap-3 shrink-0">
+        <span class="w-10 h-10 rounded-2xl bg-primary text-accent text-xl font-bold flex items-center justify-center shadow-sm">W</span>
+        <div class="leading-tight">
+          <span class="block font-title text-xl lg:text-2xl font-bold tracking-wider text-primary">WYNDHAM</span>
+          <span class="block text-[10px] tracking-[0.22em] uppercase text-teal">Natal Pitangui Praia</span>
+        </div>
+      </a>
+      <nav class="hidden xl:flex items-center gap-6">
+        <a href="index.html" class="font-title text-[17px] font-medium text-dark hover:text-primary transition">Home</a>
+        <a href="o-hotel.html" class="font-title text-[17px] font-medium text-dark hover:text-primary transition">O Hotel</a>
+        <a href="acomodacoes.html" class="font-title text-[17px] font-bold text-primary">Acomodações</a>
+        <a href="gastronomia.html" class="font-title text-[17px] font-medium text-dark hover:text-primary transition">Gastronomia</a>
+        <a href="eventos.html" class="font-title text-[17px] font-medium text-dark hover:text-primary transition">Eventos</a>
+        <a href="destino.html" class="font-title text-[17px] font-medium text-dark hover:text-primary transition">Destino</a>
+        <a href="galeria.html" class="font-title text-[17px] font-medium text-dark hover:text-primary transition">Galeria</a>
+        <a href="informacoes.html" class="font-title text-[17px] font-medium text-dark hover:text-primary transition">Informações</a>
+        <a href="contato.html" class="font-title text-[17px] font-medium text-dark hover:text-primary transition">Contato</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <a href="https://reservas.wyndhamnatalpitangui.com/" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex site-button butn-bg-shape !py-2.5 !px-6 !text-base">
+          <i class="fa-solid fa-calendar-check text-sm"></i> Reservar
+        </a>
+        <button type="button" data-drawer-open aria-label="Abrir menu" class="xl:hidden w-11 h-11 rounded-full bg-paleAqua text-primary flex items-center justify-center">
+          <i class="fa-solid fa-bars text-lg"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div id="mobile-drawer-backdrop" class="fixed inset-0 bg-dark/60 backdrop-blur-sm z-50 hidden"></div>
+  <aside id="mobile-drawer" class="fixed top-0 right-0 h-full w-80 max-w-[85vw] bg-white z-50 translate-x-full transition-transform duration-300 shadow-2xl flex flex-col">
+    <div class="p-6 bg-primary text-white flex items-center justify-between">
+      <div><span class="block font-title text-xl font-bold tracking-wider">WYNDHAM</span><span class="block text-[10px] tracking-[0.22em] uppercase text-paleAqua">Natal Pitangui Praia</span></div>
+      <button type="button" data-drawer-close aria-label="Fechar menu" class="w-9 h-9 rounded-full bg-white/15 flex items-center justify-center"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <nav class="p-6 flex-1 overflow-y-auto space-y-2">
+      <a href="index.html" class="block px-4 py-2.5 rounded-xl hover:bg-paleAqua/40 text-dark font-medium">Home</a>
+      <a href="o-hotel.html" class="block px-4 py-2.5 rounded-xl hover:bg-paleAqua/40 text-dark font-medium">O Hotel</a>
+      <a href="acomodacoes.html" class="block px-4 py-2.5 rounded-xl bg-paleAqua/60 text-primary font-semibold">Acomodações</a>
+      <a href="gastronomia.html" class="block px-4 py-2.5 rounded-xl hover:bg-paleAqua/40 text-dark font-medium">Gastronomia</a>
+      <a href="eventos.html" class="block px-4 py-2.5 rounded-xl hover:bg-paleAqua/40 text-dark font-medium">Eventos</a>
+      <a href="destino.html" class="block px-4 py-2.5 rounded-xl hover:bg-paleAqua/40 text-dark font-medium">Destino</a>
+      <a href="galeria.html" class="block px-4 py-2.5 rounded-xl hover:bg-paleAqua/40 text-dark font-medium">Galeria</a>
+      <a href="informacoes.html" class="block px-4 py-2.5 rounded-xl hover:bg-paleAqua/40 text-dark font-medium">Informações & FAQ</a>
+      <a href="contato.html" class="block px-4 py-2.5 rounded-xl hover:bg-paleAqua/40 text-dark font-medium">Contato</a>
+    </nav>
+    <div class="p-6 border-t border-primary/10 bg-eggshell">
+      <a href="https://reservas.wyndhamnatalpitangui.com/" target="_blank" rel="noopener noreferrer" class="site-button butn-bg-shape w-full !py-2.5">Reservar Agora</a>
+    </div>
+  </aside>
+
+  <!-- INNER BANNER -->
+  <section class="inner-banner py-16 lg:py-22 text-center">
+    <div class="relative z-10 max-w-4xl mx-auto px-5">
+      <p class="font-display text-2xl text-teal mb-1">Descanse ao som do mar</p>
+      <h1 class="font-title text-5xl sm:text-6xl font-bold text-primary">Acomodações</h1>
+      <p class="text-body mt-3 max-w-2xl mx-auto">
+        Compare todas as 7 categorias com varanda privativa, ar-condicionado, Smart TV internacional, frigobar, micro-ondas, cafeteira e cofre.
+      </p>
+      <div class="mt-4 inline-flex items-center gap-2.5 px-5 py-2 rounded-full bg-white/80 border border-primary/15 text-sm font-semibold text-primary shadow-sm">
+        <a href="index.html" class="hover:text-accent transition">Home</a>
+        <span class="text-accent">—</span>
+        <span>Acomodações</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAIN LIST LAYOUT (Travlla tour-list-style: Sticky Sidebar + Horizontal Room Cards) -->
+  <section class="py-14 lg:py-20">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="grid lg:grid-cols-12 gap-8 items-start">
+
+        <!-- LEFT STICKY FILTER SIDEBAR -->
+        <aside class="lg:col-span-4 lg:sticky lg:top-24 bg-white border border-primary/15 rounded-[30px] p-6 sm:p-8 shadow-lg space-y-6">
+          <div class="border-b border-primary/15 pb-4">
+            <h2 class="font-title text-2xl font-bold text-primary">Filtrar Suítes</h2>
+            <p id="room-count-badge" class="text-xs font-semibold text-teal mt-1">7 acomodações encontradas</p>
+          </div>
+
+          <!-- Filter by View -->
+          <div class="border-b border-primary/15 pb-5">
+            <p class="font-title font-bold text-dark text-base mb-3">Tipo de Vista</p>
+            <div class="flex flex-wrap gap-2">
+              <button type="button" data-filter-view="all" class="px-4 py-2 rounded-full text-xs font-bold bg-[#006DB7] text-white shadow-md transition">Todas (7)</button>
+              <button type="button" data-filter-view="mar" class="px-4 py-2 rounded-full text-xs font-bold bg-white text-[#006DB7] border border-primary/20 hover:border-primary transition">Vista Mar</button>
+              <button type="button" data-filter-view="piscina" class="px-4 py-2 rounded-full text-xs font-bold bg-white text-[#006DB7] border border-primary/20 hover:border-primary transition">Vista Piscina</button>
+              <button type="button" data-filter-view="patio" class="px-4 py-2 rounded-full text-xs font-bold bg-white text-[#006DB7] border border-primary/20 hover:border-primary transition">Vista Pátio</button>
+            </div>
+          </div>
+
+          <!-- Filter by Capacity -->
+          <div class="border-b border-primary/15 pb-5">
+            <label for="filter-capacity" class="block font-title font-bold text-dark text-base mb-2.5">Capacidade Mínima</label>
+            <select id="filter-capacity" class="w-full h-12 rounded-2xl border border-primary/20 bg-bodyBg/50 px-4 text-sm font-semibold text-dark focus:outline-none focus:border-primary">
+              <option value="0">Qualquer capacidade</option>
+              <option value="4">Até 4 hóspedes</option>
+              <option value="6">Até 6 hóspedes (Família)</option>
+            </select>
+          </div>
+
+          <!-- Filter PCD -->
+          <div class="border-b border-primary/15 pb-5">
+            <label class="flex items-center gap-3 cursor-pointer">
+              <input id="filter-pcd" type="checkbox" class="w-5 h-5 rounded accent-[#006DB7]" />
+              <span class="text-sm font-semibold text-dark">Apenas quartos acessíveis (PCD)</span>
+            </label>
+          </div>
+
+          <!-- Included in All Rooms -->
+          <div class="bg-eggshell rounded-2xl p-5 space-y-2.5 text-xs text-body">
+            <p class="font-title font-bold text-primary text-base">Incluso em todas as categorias</p>
+            <p><i class="fa-solid fa-check text-accent mr-2"></i>100% não fumantes · Estadia mínima: 1 noite</p>
+            <p><i class="fa-solid fa-check text-accent mr-2"></i>Check-in 14h · Check-out 12h</p>
+            <p><i class="fa-solid fa-check text-accent mr-2"></i>Ar-condicionado, Smart TV, Wi-Fi e Cofre</p>
+            <p><i class="fa-solid fa-check text-accent mr-2"></i>Frigobar, Micro-ondas, Cafeteira e Águas cortesia</p>
+          </div>
+        </aside>
+
+        <!-- RIGHT HORIZONTAL ROOM CARDS (All 7 Wyndham Categories) -->
+        <div class="lg:col-span-8 space-y-6">
+
+          <!-- 1. SUÍTE DELUXE VISTA MAR -->
+          <article data-room-card data-view="mar" data-pcd="false" data-capacity="6" class="trv-card overflow-hidden flex flex-col md:flex-row">
+            <div class="md:w-72 lg:w-80 shrink-0 relative h-60 md:h-auto">
+              <img src="assets/images/suite-vista-mar.jpg" alt="Suíte Deluxe Vista Mar" class="w-full h-full object-cover" />
+              <span class="absolute top-4 left-4 px-3.5 py-1 rounded-full bg-accent text-dark text-xs font-extrabold shadow">Mais Espaçosa</span>
+            </div>
+            <div class="p-6 sm:p-7 flex-1 flex flex-col justify-between">
+              <div>
+                <div class="flex flex-wrap items-start justify-between gap-3">
+                  <div>
+                    <span class="inline-block px-3.5 py-1 rounded-e-full -ml-6 sm:-ml-7 bg-primary text-white text-xs font-bold mb-2">
+                      <i class="fa-solid fa-users text-accent mr-1"></i> Até 6 Hóspedes · Vista Mar
+                    </span>
+                    <h3 class="font-title text-2xl sm:text-3xl font-bold text-primary">Suíte Deluxe Vista Mar</h3>
+                  </div>
+                  <div class="text-left sm:text-right">
+                    <span class="block text-[11px] uppercase tracking-wider text-slate-400">A partir de</span>
+                    <span class="font-title text-2xl sm:text-3xl font-black text-accent">R$ 2.248,75</span>
+                    <span class="block text-[11px] text-slate-400">por noite</span>
+                  </div>
+                </div>
+                <p class="text-sm text-body mt-3 leading-relaxed">
+                  Nossa categoria mais ampla para famílias e grupos: conta com <strong>cama de casal, duas camas de solteiro e sofá-cama</strong>, varanda frente mar, facilidades para passar roupa, água mineral de cortesia e amenities exclusivos.
+                </p>
+                <div class="flex flex-wrap gap-2 mt-4 text-xs font-semibold text-primary">
+                  <span class="px-3 py-1 rounded-full bg-paleAqua/70">Cama Casal + 2 Solteiro + Sofá-cama</span>
+                  <span class="px-3 py-1 rounded-full bg-paleAqua/70">Micro-ondas & Cafeteira</span>
+                  <span class="px-3 py-1 rounded-full bg-paleAqua/70">Varanda Frente Mar</span>
+                </div>
+              </div>
+              <div class="mt-6 pt-4 border-t border-primary/10 flex flex-wrap items-center justify-between gap-3">
+                <span class="text-xs text-teal font-semibold"><i class="fa-solid fa-star text-accent mr-1"></i> Ideal para famílias até 6 pessoas</span>
+                <a href="https://reservas.wyndhamnatalpitangui.com/hotels/HOTEL_OMNI_23043/rooms/142204" target="_blank" rel="noopener noreferrer" class="site-button butn-bg-shape !py-2.5 !px-6 !text-sm">
+                  Reservar Suíte <i class="fa-solid fa-arrow-right text-xs"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2. SUPERIOR VISTA MAR -->
+          <article data-room-card data-view="mar" data-pcd="false" data-capacity="4" class="trv-card overflow-hidden flex flex-col md:flex-row">
+            <div class="md:w-72 lg:w-80 shrink-0 relative h-60 md:h-auto">
+              <img src="assets/images/suite-vista-mar.jpg" alt="Superior Vista Mar" class="w-full h-full object-cover" />
+            </div>
+            <div class="p-6 sm:p-7 flex-1 flex flex-col justify-between">
+              <div>
+                <div class="flex flex-wrap items-start justify-between gap-3">
+                  <div>
+                    <span class="inline-block px-3.5 py-1 rounded-e-full -ml-6 sm:-ml-7 bg-primary text-white text-xs font-bold mb-2">
+                      <i class="fa-solid fa-users text-accent mr-1"></i> Até 4 Hóspedes · Vista Mar
+                    </span>
+                    <h3 class="font-title text-2xl sm:text-3xl font-bold text-primary">Superior Vista Mar</h3>
+                  </div>
+                  <div class="text-left sm:text-right">
+                    <span class="block text-[11px] uppercase tracking-wider text-slate-400">A partir de</span>
+                    <span class="font-title text-2xl sm:text-3xl font-black text-accent">R$ 1.294,18</span>
+                    <span class="block text-[11px] text-slate-400">por noite</span>
+                  </div>
+                </div>
+                <p class="text-sm text-body mt-3 leading-relaxed">
+                  Acorde com a brisa do oceano: cama de casal e sofá-cama com dimensões equivalentes, TV internacional, cafeteira, micro-ondas, frigobar, secador de cabelo e 2 águas minerais de cortesia.
+                </p>
+                <div class="flex flex-wrap gap-2 mt-4 text-xs font-semibold text-primary">
+                  <span class="px-3 py-1 rounded-full bg-paleAqua/70">Casal + Sofá-cama</span>
+                  <span class="px-3 py-1 rounded-full bg-paleAqua/70">Varanda Vista Mar</span>
+                  <span class="px-3 py-1 rounded-full bg-paleAqua/70">Smart TV & Wi-Fi</span>
+                </div>
+              </div>
+              <div class="mt-6 pt-4 border-t border-primary/10 flex flex-wrap items-center justify-between gap-3">
+                <span class="text-xs text-teal font-semibold">Estadia mínima: 1 noite</span>
+                <a href="https://reservas.wyndhamnatalpitangui.com/hotels/HOTEL_OMNI_23043/rooms/142203" target="_blank" rel="noopener noreferrer" class="site-button outline !py-2 !px-5">
+                  Reservar Agora
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3. SUPERIOR VISTA MAR - PCD -->
+          <article data-room-card data-view="mar" data-pcd="true" data-capacity="4" class="trv-card overflow-hidden flex flex-col md:flex-row">
+            <div class="md:w-72 lg:w-80 shrink-0 relative h-60 md:h-auto">
+              <img src="assets/images/suite-vista-mar.jpg" alt="Superior Vista Mar - PCD" class="w-full h-full object-cover" />
+              <span class="absolute top-4 left-4 px-3.5 py-1 rounded-full bg-teal text-white text-xs font-bold shadow"><i class="fa-solid fa-wheelchair mr-1"></i> Acessível PCD</span>
+            </div>
+            <div class="p-6 sm:p-7 flex-1 flex flex-col justify-between">
+              <div>
+                <div class="flex flex-wrap items-start justify-between gap-3">
+                  <div>
+                    <span class="inline-block px-3.5 py-1 rounded-e-full -ml-6 sm:-ml-7 bg-teal text-white text-xs font-bold mb-2">
+                      <i class="fa-solid fa-wheelchair mr-1"></i> PCD · Até 4 Hóspedes · Vista Mar
+                    </span>
+                    <h3 class="font-title text-2xl sm:text-3xl font-bold text-primary">Superior Vista Mar — PCD</h3>
+                  </div>
+                  <div class="text-left sm:text-right">
+                    <span class="block text-[11px] uppercase tracking-wider text-slate-400">A partir de</span>
+                    <span class="font-title text-2xl sm:text-3xl font-black text-accent">R$ 1.294,18</span>
+                    <span class="block text-[11px] text-slate-400">por noite</span>
+                  </div>
+                </div>
+                <p class="text-sm text-body mt-3 leading-relaxed">
+                  Unidade adaptada com acessibilidade total e vista para o mar. Equipada com cama de casal, sofá-cama, ar-condicionado, Wi-Fi, cafeteira, micro-ondas, frigobar, cofre e secador de cabelo.
+                </p>
+                <div class="flex flex-wrap gap-2 mt-4 text-xs font-semibold text-primary">
+                  <span class="px-3 py-1 rounded-full bg-paleAqua/70">Acessibilidade PCD</span>
+                  <span class="px-3 py-1 rounded-full bg-paleAqua/70">Vista Mar</span>
+                  <span class="px-3 py-1 rounded-full bg-paleAqua/70">Casal + Sofá-cama</span>
+                </div>
+              </div>
+              <div class="mt-6 pt-4 border-t border-primary/10 flex flex-wrap items-center justify-between gap-3">
+                <span class="text-xs text-teal font-semibold">Estadia mínima: 1 noite</span>
+                <a href="https://reservas.wyndhamnatalpitangui.com/hotels/HOTEL_OMNI_23043/rooms/142202" target="_blank" rel="noopener noreferrer" class="site-button outline !py-2 !px-5">
+                  Reservar Agora
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4. SUPERIOR VISTA PISCINA -->
+          <article data-room-card data-view="piscina" data-pcd="false" data-capacity="4" class="trv-card overflow-hidden flex flex-col md:flex-row">
+            <div class="md:w-72 lg:w-80 shrink-0 relative h-60 md:h-auto">
+              <img src="assets/images/suite-piscina.jpg" alt="Superior Vista Piscina" class="w-full h-full object-cover" />
+            </div>
+            <div class="p-6 sm:p-7 flex-1 flex flex-col justify-between">
+              <div>
+                <div class="flex flex-wrap items-start justify-between gap-3">
+                  <div>
+                    <span class="inline-block px-3.5 py-1 rounded-e-full -ml-6 sm:-ml-7 bg-primary text-white text-xs font-bold mb-2">
+                      <i class="fa-solid fa-users text-accent mr-1"></i> Até 4 Hóspedes · Vista Piscina
+                    </span>
+                    <h3 class="font-title text-2xl sm:text-3xl font-bold text-primary">Superior Vista Piscina</h3>
+                  </div>
+                  <div class="text-left sm:text-right">
+                    <span class="block text-[11px] uppercase tracking-wider text-slate-400">A partir de</span>
+                    <span class="font-title text-2xl sm:text-3xl font-black text-accent">R$ 1.147,32</span>
+                    <span class="block text-[11px] text-slate-400">por noite</span>
+                  </div>
+                </div>
+                <p class="text-sm text-body mt-3 leading-relaxed">
+                  Vista privilegiada para as piscinas e jardins tropicais do resort. Dispõe de cama de casal, sofá-cama, chuveiro relaxante, produtos de banho cortesia, TV internacional, frigobar, micro-ondas e cafeteira.
+                </p>
+                <div class="flex flex-wrap gap-2 mt-4 text-xs font-semibold text-primary">
+                  <span class="px-3 py-1 rounded-full bg-paleAqua/70">Casal + Sofá-cama</span>
+                  <span class="px-3 py-1 rounded-full bg-paleAqua/70">Vista Piscina</span>
+                  <span class="px-3 py-1 rounded-full bg-paleAqua/70">2 Águas Cortesia</span>
+                </div>
+              </div>
+              <div class="mt-6 pt-4 border-t border-primary/10 flex flex-wrap items-center justify-between gap-3">
+                <span class="text-xs text-teal font-semibold">Estadia mínima: 1 noite</span>
+                <a href="https://reservas.wyndhamnatalpitangui.com/hotels/HOTEL_OMNI_23043/rooms/142201" target="_blank" rel="noopener noreferrer" class="site-button outline !py-2 !px-5">
+                  Reservar Agora
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5. SUPERIOR VISTA PISCINA - PCD -->
+          <article data-room-card data-view="piscina" data-pcd="true" data-capacity="4" class="trv-card overflow-hidden flex flex-col md:flex-row">
+            <div class="md:w-72 lg:w-80 shrink-0 relative h-60 md:h-auto">
+              <img src="assets/images/suite-piscina.jpg" alt="Superior Vista Piscina - PCD" class="w-full h-full object-cover" />
+              <span class="absolute top-4 left-4 px-3.5 py-1 rounded-full bg-teal text-white text-xs font-bold shadow"><i class="fa-solid fa-wheelchair mr-1"></i> Acessível PCD</span>
+            </div>
+            <div class="p-6 sm:p-7 flex-1 flex flex-col justify-between">
+              <div>
+                <div class="flex flex-wrap items-start justify-between gap-3">
+                  <div>
+                    <span class="inline-block px-3.5 py-1 rounded-e-full -ml-6 sm:-ml-7 bg-teal text-white text-xs font-bold mb-2">
+                      <i class="fa-solid fa-wheelchair mr-1"></i> PCD · Até 4 Hóspedes · Vista Piscina
+                    </span>
+                    <h3 class="font-title text-2xl sm:text-3xl font-bold text-primary">Superior Vista Piscina — PCD</h3>
+                  </div>
+                  <div class="text-left sm:text-right">
+                    <span class="block text-[11px] uppercase tracking-wider text-slate-400">A partir de</span>
+                    <span class="font-title text-2xl sm:text-3xl font-black text-accent">R$ 1.147,32</span>
+                    <span class="block text-[11px] text-slate-400">por noite</span>
+                  </div>
+                </div>
+                <p class="text-sm text-body mt-3 leading-relaxed">
+                  Unidade acessível (PCD) com vista para a área de piscinas. Conta com cama de casal, sofá-cama, Wi-Fi gratuito, Smart TV, ar-condicionado, frigobar, micro-ondas, cafeteira e cofre.
+                </p>
+                <div class="flex flex-wrap gap-2 mt-4 text-xs font-semibold text-primary">
+                  <span class="px-3 py-1 rounded-full bg-paleAqua/70">Acessibilidade PCD</span>
+                  <span class="px-3 py-1 rounded-full bg-paleAqua/70">Vista Piscina</span>
+                  <span class="px-3 py-1 rounded-full bg-paleAqua/70">Casal + Sofá-cama</span>
+                </div>
+              </div>
+              <div class="mt-6 pt-4 border-t border-primary/10 flex flex-wrap items-center justify-between gap-3">
+                <span class="text-xs text-teal font-semibold">Estadia mínima: 1 noite</span>
+                <a href="https://reservas.wyndhamnatalpitangui.com/hotels/HOTEL_OMNI_23043/rooms/142200" target="_blank" rel="noopener noreferrer" class="site-button outline !py-2 !px-5">
+                  Reservar Agora
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 6. SUPERIOR VISTA PÁTIO -->
+          <article data-room-card data-view="patio" data-pcd="false" data-capacity="4" class="trv-card overflow-hidden flex flex-col md:flex-row">
+            <div class="md:w-72 lg:w-80 shrink-0 relative h-60 md:h-auto">
+              <img src="assets/images/suite-patio.jpg" alt="Superior Vista Pátio" class="w-full h-full object-cover" />
+              <span class="absolute top-4 left-4 px-3.5 py-1 rounded-full bg-primary text-white text-xs font-bold shadow">Melhor Custo-Benefício</span>
+            </div>
+            <div class="p-6 sm:p-7 flex-1 flex flex-col justify-between">
+              <div>
+                <div class="flex flex-wrap items-start justify-between gap-3">
+                  <div>
+                    <span class="inline-block px-3.5 py-1 rounded-e-full -ml-6 sm:-ml-7 bg-primary text-white text-xs font-bold mb-2">
+                      <i class="fa-solid fa-users text-accent mr-1"></i> Até 4 Hóspedes · Vista Pátio
+                    </span>
+                    <h3 class="font-title text-2xl sm:text-3xl font-bold text-primary">Superior Vista Pátio</h3>
+                  </div>
+                  <div class="text-left sm:text-right">
+                    <span class="block text-[11px] uppercase tracking-wider text-slate-400">A partir de</span>
+                    <span class="font-title text-2xl sm:text-3xl font-black text-accent">R$ 917,86</span>
+                    <span class="block text-[11px] text-slate-400">por noite</span>
+                  </div>
+                </div>
+                <p class="text-sm text-body mt-3 leading-relaxed">
+                  Ambiente silencioso e moderno com vista para o pátio interno. Cama de casal + sofá-cama com medidas de casal convencional, Wi-Fi gratuito, TV internacional, frigobar, micro-ondas, cafeteira e cofre.
+                </p>
+                <div class="flex flex-wrap gap-2 mt-4 text-xs font-semibold text-primary">
+                  <span class="px-3 py-1 rounded-full bg-paleAqua/70">Casal + Sofá-cama</span>
+                  <span class="px-3 py-1 rounded-full bg-paleAqua/70">Vista Pátio</span>
+                  <span class="px-3 py-1 rounded-full bg-paleAqua/70">Varanda Privativa</span>
+                </div>
+              </div>
+              <div class="mt-6 pt-4 border-t border-primary/10 flex flex-wrap items-center justify-between gap-3">
+                <span class="text-xs text-teal font-semibold">Estadia mínima: 1 noite</span>
+                <a href="https://reservas.wyndhamnatalpitangui.com/hotels/HOTEL_OMNI_23043/rooms/142199" target="_blank" rel="noopener noreferrer" class="site-button outline !py-2 !px-5">
+                  Reservar Agora
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 7. SUPERIOR VISTA PÁTIO - PCD -->
+          <article data-room-card data-view="patio" data-pcd="true" data-capacity="4" class="trv-card overflow-hidden flex flex-col md:flex-row">
+            <div class="md:w-72 lg:w-80 shrink-0 relative h-60 md:h-auto">
+              <img src="assets/images/suite-patio.jpg" alt="Superior Vista Pátio - PCD" class="w-full h-full object-cover" />
+              <span class="absolute top-4 left-4 px-3.5 py-1 rounded-full bg-teal text-white text-xs font-bold shadow"><i class="fa-solid fa-wheelchair mr-1"></i> Acessível PCD</span>
+            </div>
+            <div class="p-6 sm:p-7 flex-1 flex flex-col justify-between">
+              <div>
+                <div class="flex flex-wrap items-start justify-between gap-3">
+                  <div>
+                    <span class="inline-block px-3.5 py-1 rounded-e-full -ml-6 sm:-ml-7 bg-teal text-white text-xs font-bold mb-2">
+                      <i class="fa-solid fa-wheelchair mr-1"></i> PCD · Até 4 Hóspedes · Vista Pátio
+                    </span>
+                    <h3 class="font-title text-2xl sm:text-3xl font-bold text-primary">Superior Vista Pátio — PCD</h3>
+                  </div>
+                  <div class="text-left sm:text-right">
+                    <span class="block text-[11px] uppercase tracking-wider text-slate-400">A partir de</span>
+                    <span class="font-title text-2xl sm:text-3xl font-black text-accent">R$ 917,86</span>
+                    <span class="block text-[11px] text-slate-400">por noite</span>
+                  </div>
+                </div>
+                <p class="text-sm text-body mt-3 leading-relaxed">
+                  Unidade acessível (PCD) com vista para o pátio interno, oferecendo praticidade, conforto e todas as facilidades da categoria Superior (casal + sofá-cama, micro-ondas, cafeteira, frigobar e Wi-Fi).
+                </p>
+                <div class="flex flex-wrap gap-2 mt-4 text-xs font-semibold text-primary">
+                  <span class="px-3 py-1 rounded-full bg-paleAqua/70">Acessibilidade PCD</span>
+                  <span class="px-3 py-1 rounded-full bg-paleAqua/70">Vista Pátio</span>
+                  <span class="px-3 py-1 rounded-full bg-paleAqua/70">Casal + Sofá-cama</span>
+                </div>
+              </div>
+              <div class="mt-6 pt-4 border-t border-primary/10 flex flex-wrap items-center justify-between gap-3">
+                <span class="text-xs text-teal font-semibold">Estadia mínima: 1 noite</span>
+                <a href="https://reservas.wyndhamnatalpitangui.com/hotels/HOTEL_OMNI_23043/rooms/142198" target="_blank" rel="noopener noreferrer" class="site-button outline !py-2 !px-5">
+                  Reservar Agora
+                </a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-eggshell text-primary border-t border-primary/15 pt-14 pb-8">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 grid sm:grid-cols-2 lg:grid-cols-4 gap-8 pb-10">
+      <div>
+        <span class="block font-title text-2xl font-bold tracking-wider text-primary">WYNDHAM</span>
+        <span class="block text-[10px] tracking-[0.22em] uppercase text-teal mb-3">Natal Pitangui Praia</span>
+        <p class="text-sm text-body">Av. Rocco Rosso, S/N, Extremoz - RN, 59575-000</p>
+      </div>
+      <div>
+        <h4 class="font-title text-lg font-bold mb-3">Páginas</h4>
+        <ul class="space-y-2 text-sm text-body">
+          <li><a href="index.html" class="hover:text-primary">Home</a></li>
+          <li><a href="o-hotel.html" class="hover:text-primary">O Hotel</a></li>
+          <li><a href="gastronomia.html" class="hover:text-primary">Gastronomia</a></li>
+          <li><a href="eventos.html" class="hover:text-primary">Eventos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-title text-lg font-bold mb-3">Informações</h4>
+        <ul class="space-y-2 text-sm text-body">
+          <li><a href="destino.html" class="hover:text-primary">Destino Pitangui</a></li>
+          <li><a href="galeria.html" class="hover:text-primary">Galeria</a></li>
+          <li><a href="informacoes.html" class="hover:text-primary">FAQ & Horários</a></li>
+          <li><a href="contato.html" class="hover:text-primary">Contato</a></li>
+        </ul>
+      </div>
+      <div class="space-y-2 text-sm text-body">
+        <h4 class="font-title text-lg font-bold text-primary mb-3">Central de Reservas</h4>
+        <p><a href="tel:+558431900109" class="hover:text-primary"><i class="fa-solid fa-phone text-accent mr-2"></i>(84) 3190-0109</a></p>
+        <p><a href="https://wa.me/5584981301521" target="_blank" rel="noopener noreferrer" class="hover:text-primary"><i class="fa-brands fa-whatsapp text-teal mr-2"></i>(84) 98130-1521</a></p>
+        <p><a href="mailto:reservas@wyndhamnatalpitangui.com" class="hover:text-primary"><i class="fa-solid fa-envelope text-primary mr-2"></i>reservas@wyndhamnatalpitangui.com</a></p>
+      </div>
+    </div>
+    <div class="border-t border-primary/15 pt-5 text-center text-xs text-body">
+      © 2026 Wyndham Natal Pitangui Praia · WHR HOTELARIA SPE LTDA - CNPJ 37.352.869/0003-77
+    </div>
+  </footer>
+
+  <a href="https://wa.me/5584981301521" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"
+     class="fixed bottom-6 right-6 z-40 w-14 h-14 rounded-full bg-[#25D366] text-white shadow-2xl flex items-center justify-center text-2xl hover:scale-110 transition">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

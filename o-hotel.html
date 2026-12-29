@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>O Hotel | Wyndham Natal Pitangui | Praia de Pitangui</title>
+  <meta name="description" content="Conheça a estrutura completa do Wyndham Natal Pitangui Praia: piscinas adulto e infantil, sauna, fitness center, espaço kids, Restaurante Acquarela e localização pé na areia." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Afacad:wght@400;500;600;700&family=Figtree:wght@400;500;600;700&family=Inter:wght@400;500;600&family=Kaushan+Script&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: "#006DB7",
+            primaryDark: "#004E89",
+            teal: "#0097B2",
+            accent: "#FFAA0D",
+            bodyBg: "#EDF9FC",
+            paleAqua: "#D7EEF4",
+            eggshell: "#FFF8EB",
+            body: "#2C5364",
+            dark: "#06283D",
+          },
+          fontFamily: {
+            display: ['"Kaushan Script"', "cursive"],
+            title: ['"Afacad"', "sans-serif"],
+            sans: ['"Figtree"', "sans-serif"],
+          },
+        },
+      },
+    };
+  </script>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body class="bg-bodyBg text-body antialiased">
+
+  <!-- INNER HEADER -->
+  <header class="site-header-inner py-3.5">
+    <div class="max-w-7xl mx-auto px-5 lg:px-8 flex items-center justify-between gap-4">
+      <a href="index.html" class="flex items-center gap-3 shrink-0">
+        <span class="w-10 h-10 rounded-2xl bg-primary text-accent text-xl font-bold flex items-center justify-center shadow-sm">W</span>
+        <div class="leading-tight">
+          <span class="block font-title text-xl lg:text-2xl font-bold tracking-wider text-primary">WYNDHAM</span>
+          <span class="block text-[10px] tracking-[0.22em] uppercase text-teal">Natal Pitangui Praia</span>
+        </div>
+      </a>
+      <nav class="hidden xl:flex items-center gap-6">
+        <a href="index.html" class="font-title text-[17px] font-medium text-dark hover:text-primary transition">Home</a>
+        <a href="o-hotel.html" class="font-title text-[17px] font-bold text-primary">O Hotel</a>
+        <a href="acomodacoes.html" class="font-title text-[17px] font-medium text-dark hover:text-primary transition">Acomodações</a>
+        <a href="gastronomia.html" class="font-title text-[17px] font-medium text-dark hover:text-primary transition">Gastronomia</a>
+        <a href="eventos.html" class="font-title text-[17px] font-medium text-dark hover:text-primary transition">Eventos</a>
+        <a href="destino.html" class="font-title text-[17px] font-medium text-dark hover:text-primary transition">Destino</a>
+        <a href="galeria.html" class="font-title text-[17px] font-medium text-dark hover:text-primary transition">Galeria</a>
+        <a href="informacoes.html" class="font-title text-[17px] font-medium text-dark hover:text-primary transition">Informações</a>
+        <a href="contato.html" class="font-title text-[17px] font-medium text-dark hover:text-primary transition">Contato</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <a href="https://reservas.wyndhamnatalpitangui.com/" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex site-button butn-bg-shape !py-2.5 !px-6 !text-base">
+          <i class="fa-solid fa-calendar-check text-sm"></i> Reservar
+        </a>
+        <button type="button" data-drawer-open aria-label="Abrir menu" class="xl:hidden w-11 h-11 rounded-full bg-paleAqua text-primary flex items-center justify-center hover:bg-primary hover:text-white transition">
+          <i class="fa-solid fa-bars text-lg"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div id="mobile-drawer-backdrop" class="fixed inset-0 bg-dark/60 backdrop-blur-sm z-50 hidden"></div>
+  <aside id="mobile-drawer" class="fixed top-0 right-0 h-full w-80 max-w-[85vw] bg-white z-50 translate-x-full transition-transform duration-300 shadow-2xl flex flex-col">
+    <div class="p-6 bg-primary text-white flex items-center justify-between">
+      <div><span class="block font-title text-xl font-bold tracking-wider">WYNDHAM</span><span class="block text-[10px] tracking-[0.22em] uppercase text-paleAqua">Natal Pitangui Praia</span></div>
+      <button type="button" data-drawer-close aria-label="Fechar menu" class="w-9 h-9 rounded-full bg-white/15 flex items-center justify-center"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <nav class="p-6 flex-1 overflow-y-auto space-y-2">
+      <a href="index.html" class="block px-4 py-2.5 rounded-xl hover:bg-paleAqua/40 text-dark font-medium">Home</a>
+      <a href="o-hotel.html" class="block px-4 py-2.5 rounded-xl bg-paleAqua/60 text-primary font-semibold">O Hotel</a>
+      <a href="acomodacoes.html" class="block px-4 py-2.5 rounded-xl hover:bg-paleAqua/40 text-dark font-medium">Acomodações</a>
+      <a href="gastronomia.html" class="block px-4 py-2.5 rounded-xl hover:bg-paleAqua/40 text-dark font-medium">Gastronomia</a>
+      <a href="eventos.html" class="block px-4 py-2.5 rounded-xl hover:bg-paleAqua/40 text-dark font-medium">Eventos</a>
+      <a href="destino.html" class="block px-4 py-2.5 rounded-xl hover:bg-paleAqua/40 text-dark font-medium">Destino</a>
+      <a href="galeria.html" class="block px-4 py-2.5 rounded-xl hover:bg-paleAqua/40 text-dark font-medium">Galeria</a>
+      <a href="informacoes.html" class="block px-4 py-2.5 rounded-xl hover:bg-paleAqua/40 text-dark font-medium">Informações & FAQ</a>
+      <a href="contato.html" class="block px-4 py-2.5 rounded-xl hover:bg-paleAqua/40 text-dark font-medium">Contato</a>
+    </nav>
+    <div class="p-6 border-t border-primary/10 bg-eggshell">
+      <a href="https://reservas.wyndhamnatalpitangui.com/" target="_blank" rel="noopener noreferrer" class="site-button butn-bg-shape w-full !py-2.5">Reservar Agora</a>
+    </div>
+  </aside>
+
+  <!-- INNER BANNER (Travlla about-1 Style) -->
+  <section class="inner-banner py-16 lg:py-24 text-center">
+    <div class="relative z-10 max-w-4xl mx-auto px-5">
+      <p class="font-display text-2xl text-teal mb-1">Bem-vindo ao litoral norte potiguar</p>
+      <h1 class="font-title text-5xl sm:text-6xl font-bold text-primary">O Hotel</h1>
+      <div class="mt-4 inline-flex items-center gap-2.5 px-5 py-2 rounded-full bg-white/80 border border-primary/15 text-sm font-semibold text-primary shadow-sm">
+        <a href="index.html" class="hover:text-accent transition">Home</a>
+        <span class="text-accent">—</span>
+        <span>O Hotel</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CIRCULAR COLLAGE + STORY (Travlla about-1 Section 1) -->
+  <section class="py-16 lg:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
+        <!-- Left Circular Collage -->
+        <div class="lg:col-span-6 relative flex items-center justify-center">
+          <div class="w-72 h-72 sm:w-96 sm:h-96 rounded-full bg-eggshell p-4 shadow-xl relative">
+            <img src="assets/images/fachada-wyndham.jpg" alt="Fachada oficial do Wyndham Natal Pitangui" class="w-full h-full object-cover rounded-full border-[12px] border-paleAqua" />
+          </div>
+          <div class="hidden sm:block absolute -bottom-6 right-4 w-44 h-44 rounded-full border-[10px] border-white overflow-hidden shadow-2xl">
+            <img src="assets/images/lazer-piscina.jpg" alt="Piscina de frente para o mar" class="w-full h-full object-cover" />
+          </div>
+          <div class="absolute top-2 left-2 sm:left-6 bg-primary text-white rounded-3xl px-5 py-3.5 shadow-xl">
+            <span class="block font-title text-2xl font-extrabold text-accent leading-none">29/12/2025</span>
+            <span class="block text-xs text-paleAqua mt-0.5">Inauguração Oficial</span>
+          </div>
+        </div>
+
+        <!-- Right Copy -->
+        <div class="lg:col-span-6 space-y-5">
+          <p class="font-display text-2xl text-teal">Um novo padrão à beira-mar</p>
+          <h2 class="font-title text-4xl sm:text-5xl font-bold text-primary">
+            Conforto, Natureza e <span class="text-accent">Exclusividade</span>
+          </h2>
+          <p class="text-body leading-relaxed">
+            Localizado na encantadora <strong>Praia de Pitangui</strong>, em Extremoz (a apenas 23 km do centro de Natal), o <strong>Wyndham Natal Pitangui Praia</strong> foi projetado para quem busca sossego pé na areia sem abrir mão de estrutura moderna e padrão internacional de hospitalidade.
+          </p>
+          <p class="text-body leading-relaxed">
+            Cercado por dunas, lagoas e águas mornas, o hotel oferece piscinas adulto e infantil, bar na piscina, sauna, academia, espaço kids, área de jogos e a gastronomia autoral do Restaurante Acquarela.
+          </p>
+
+          <div class="grid sm:grid-cols-2 gap-4 pt-2">
+            <div class="p-4 rounded-2xl bg-bodyBg border border-primary/15 flex items-center gap-3.5">
+              <span class="w-11 h-11 rounded-xl bg-primary text-white flex items-center justify-center shrink-0"><i class="fa-solid fa-umbrella-beach"></i></span>
+              <div>
+                <p class="font-title font-bold text-primary">Pé na Areia</p>
+                <p class="text-xs text-body">Acesso direto à Praia de Pitangui</p>
+              </div>
+            </div>
+            <div class="p-4 rounded-2xl bg-bodyBg border border-primary/15 flex items-center gap-3.5">
+              <span class="w-11 h-11 rounded-xl bg-accent text-dark flex items-center justify-center shrink-0"><i class="fa-solid fa-star"></i></span>
+              <div>
+                <p class="font-title font-bold text-primary">Padrão Wyndham</p>
+                <p class="text-xs text-body">Atendimento multilíngue 24h</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ESTRUTURA COMPLETA (Travlla Dark Primary 4-Col Services Grid) -->
+  <section id="estrutura" class="py-20 lg:py-24 bg-primary pattern-dots text-white">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <p class="font-display text-2xl text-accent">Lazer & Bem-Estar</p>
+        <h2 class="font-title text-4xl sm:text-5xl font-bold text-white mt-1">
+          Nossa Estrutura <span class="text-accent">Completa</span>
+        </h2>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="bg-white text-dark rounded-[28px] p-4 shadow-xl group hover:-translate-y-1.5 transition duration-300">
+          <div class="rounded-2xl overflow-hidden h-48 mb-4">
+            <img src="assets/images/lazer-piscina.jpg" alt="Piscinas e Bar" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+          </div>
+          <div class="px-2 pb-2">
+            <h3 class="font-title text-2xl font-bold text-primary">Piscinas & Bar</h3>
+            <p class="text-sm text-body mt-1.5">Piscinas adulto e infantil frente mar com espreguiçadeiras e bar molhado com drinks tropicais.</p>
+          </div>
+        </div>
+
+        <div class="bg-white text-dark rounded-[28px] p-4 shadow-xl group hover:-translate-y-1.5 transition duration-300">
+          <div class="rounded-2xl overflow-hidden h-48 mb-4">
+            <img src="assets/images/restaurante-acquarela.jpg" alt="Restaurante Acquarela" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+          </div>
+          <div class="px-2 pb-2">
+            <h3 class="font-title text-2xl font-bold text-primary">Restaurante Acquarela</h3>
+            <p class="text-sm text-body mt-1.5">Cozinha regional e internacional pelo Chef Helbert Moura — café da manhã, almoço e jantar.</p>
+          </div>
+        </div>
+
+        <div class="bg-white text-dark rounded-[28px] p-4 shadow-xl group hover:-translate-y-1.5 transition duration-300">
+          <div class="rounded-2xl overflow-hidden h-48 mb-4">
+            <img src="assets/images/suite-vista-mar.jpg" alt="Acomodações contemporâneas" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+          </div>
+          <div class="px-2 pb-2">
+            <h3 class="font-title text-2xl font-bold text-primary">Suítes com Varanda</h3>
+            <p class="text-sm text-body mt-1.5">Design moderno, Smart TV, Wi-Fi de alta velocidade, frigobar, cafeteira e opções acessíveis PCD.</p>
+          </div>
+        </div>
+
+        <div class="bg-white text-dark rounded-[28px] p-4 shadow-xl group hover:-translate-y-1.5 transition duration-300">
+          <div class="rounded-2xl overflow-hidden h-48 mb-4">
+            <img src="assets/images/academia-wyndham.jpg" alt="Sauna, Academia e Kids" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+          </div>
+          <div class="px-2 pb-2">
+            <h3 class="font-title text-2xl font-bold text-primary">Sauna, Fitness & Kids</h3>
+            <p class="text-sm text-body mt-1.5">Academia climatizada, sauna relaxante, espaço kids dedicado e área de jogos para todas as idades.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VISÃO, MISSÃO & VALORES (Extraído de /informacoes do site oficial) -->
+  <section class="py-16 lg:py-24 bg-bodyBg">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <p class="font-display text-2xl text-teal">Nossa Essência</p>
+        <h2 class="font-title text-4xl sm:text-5xl font-bold text-primary">
+          Propósito & <span class="text-accent">Valores</span>
+        </h2>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-7">
+        <div class="leaf-step-card p-8">
+          <span class="w-14 h-14 rounded-2xl bg-primary text-accent flex items-center justify-center text-2xl mb-5"><i class="fa-solid fa-eye"></i></span>
+          <h3 class="font-title text-2xl font-bold text-primary mb-2">Visão</h3>
+          <p class="text-sm text-body leading-relaxed">
+            Ser referência em hospitalidade à beira-mar no litoral potiguar, unindo exclusividade, sofisticação contemporânea e harmonia com a natureza preservada de Pitangui.
+          </p>
+        </div>
+
+        <div class="leaf-step-card p-8">
+          <span class="w-14 h-14 rounded-2xl bg-teal text-white flex items-center justify-center text-2xl mb-5"><i class="fa-solid fa-bullseye"></i></span>
+          <h3 class="font-title text-2xl font-bold text-primary mb-2">Missão</h3>
+          <p class="text-sm text-body leading-relaxed">
+            Proporcionar estadias inesquecíveis por meio de atendimento personalizado, alta gastronomia e uma estrutura de lazer acolhedora para famílias, casais e viajantes a negócios.
+          </p>
+        </div>
+
+        <div class="leaf-step-card p-8">
+          <span class="w-14 h-14 rounded-2xl bg-accent text-dark flex items-center justify-center text-2xl mb-5"><i class="fa-solid fa-heart"></i></span>
+          <h3 class="font-title text-2xl font-bold text-primary mb-2">Valores</h3>
+          <p class="text-sm text-body leading-relaxed">
+            Integridade, excelência no serviço, trabalho em equipe, inovação constante e respeito à sustentabilidade e à cultura local do Rio Grande do Norte.
+          </p>
+        </div>
+      </div>
+
+      <div class="text-center mt-12">
+        <a href="acomodacoes.html" class="site-button butn-bg-shape">
+          Conhecer Nossas Acomodações <i class="fa-solid fa-arrow-right text-sm"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-eggshell text-primary border-t border-primary/15 pt-14 pb-8">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 grid sm:grid-cols-2 lg:grid-cols-4 gap-8 pb-10">
+      <div>
+        <span class="block font-title text-2xl font-bold tracking-wider text-primary">WYNDHAM</span>
+        <span class="block text-[10px] tracking-[0.22em] uppercase text-teal mb-3">Natal Pitangui Praia</span>
+        <p class="text-sm text-body">Av. Rocco Rosso, S/N, Extremoz - RN, 59575-000</p>
+      </div>
+      <div>
+        <h4 class="font-title text-lg font-bold mb-3">Páginas</h4>
+        <ul class="space-y-2 text-sm text-body">
+          <li><a href="index.html" class="hover:text-primary">Home</a></li>
+          <li><a href="acomodacoes.html" class="hover:text-primary">Acomodações</a></li>
+          <li><a href="gastronomia.html" class="hover:text-primary">Gastronomia</a></li>
+          <li><a href="eventos.html" class="hover:text-primary">Eventos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-title text-lg font-bold mb-3">Informações</h4>
+        <ul class="space-y-2 text-sm text-body">
+          <li><a href="destino.html" class="hover:text-primary">Destino Pitangui</a></li>
+          <li><a href="galeria.html" class="hover:text-primary">Galeria</a></li>
+          <li><a href="informacoes.html" class="hover:text-primary">FAQ & Horários</a></li>
+          <li><a href="contato.html" class="hover:text-primary">Contato</a></li>
+        </ul>
+      </div>
+      <div class="space-y-2 text-sm text-body">
+        <h4 class="font-title text-lg font-bold text-primary mb-3">Central de Reservas</h4>
+        <p><a href="tel:+558431900109" class="hover:text-primary"><i class="fa-solid fa-phone text-accent mr-2"></i>(84) 3190-0109</a></p>
+        <p><a href="https://wa.me/5584981301521" target="_blank" rel="noopener noreferrer" class="hover:text-primary"><i class="fa-brands fa-whatsapp text-teal mr-2"></i>(84) 98130-1521</a></p>
+        <p><a href="mailto:reservas@wyndhamnatalpitangui.com" class="hover:text-primary"><i class="fa-solid fa-envelope text-primary mr-2"></i>reservas@wyndhamnatalpitangui.com</a></p>
+      </div>
+    </div>
+    <div class="border-t border-primary/15 pt-5 text-center text-xs text-body">
+      © 2026 Wyndham Natal Pitangui Praia · WHR HOTELARIA SPE LTDA - CNPJ 37.352.869/0003-77
+    </div>
+  </footer>
+
+  <a href="https://wa.me/5584981301521" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"
+     class="fixed bottom-6 right-6 z-40 w-14 h-14 rounded-full bg-[#25D366] text-white shadow-2xl flex items-center justify-center text-2xl hover:scale-110 transition">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

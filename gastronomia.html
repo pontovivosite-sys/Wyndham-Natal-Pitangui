@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gastronomia | Restaurante Acquarela | Wyndham Natal Pitangui</title>
+  <meta name="description" content="Conheça o Restaurante Acquarela comandado pelo Chef Helbert Moura no Wyndham Natal Pitangui: café da manhã buffet, almoço, jantar e Feijoada aos Sábados com Day Use." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Afacad:wght@400;500;600;700&family=Figtree:wght@400;500;600;700&family=Inter:wght@400;500;600&family=Kaushan+Script&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: "#006DB7",
+            primaryDark: "#004E89",
+            teal: "#0097B2",
+            accent: "#FFAA0D",
+            bodyBg: "#EDF9FC",
+            paleAqua: "#D7EEF4",
+            eggshell: "#FFF8EB",
+            body: "#2C5364",
+            dark: "#06283D",
+          },
+          fontFamily: {
+            display: ['"Kaushan Script"', "cursive"],
+            title: ['"Afacad"', "sans-serif"],
+            sans: ['"Figtree"', "sans-serif"],
+          },
+        },
+      },
+    };
+  </script>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body class="bg-bodyBg text-body antialiased">
+
+  <!-- INNER HEADER -->
+  <header class="site-header-inner py-3.5">
+    <div class="max-w-7xl mx-auto px-5 lg:px-8 flex items-center justify-between gap-4">
+      <a href="index.html" class="flex items-center gap-3 shrink-0">
+        <span class="w-10 h-10 rounded-2xl bg-primary text-accent text-xl font-bold flex items-center justify-center shadow-sm">W</span>
+        <div class="leading-tight">
+          <span class="block font-title text-xl lg:text-2xl font-bold tracking-wider text-primary">WYNDHAM</span>
+          <span class="block text-[10px] tracking-[0.22em] uppercase text-teal">Natal Pitangui Praia</span>
+        </div>
+      </a>
+      <nav class="hidden xl:flex items-center gap-6">
+        <a href="index.html" class="font-title text-[17px] font-medium text-dark hover:text-primary transition">Home</a>
+        <a href="o-hotel.html" class="font-title text-[17px] font-medium text-dark hover:text-primary transition">O Hotel</a>
+        <a href="acomodacoes.html" class="font-title text-[17px] font-medium text-dark hover:text-primary transition">Acomodações</a>
+        <a href="gastronomia.html" class="font-title text-[17px] font-bold text-primary">Gastronomia</a>
+        <a href="eventos.html" class="font-title text-[17px] font-medium text-dark hover:text-primary transition">Eventos</a>
+        <a href="destino.html" class="font-title text-[17px] font-medium text-dark hover:text-primary transition">Destino</a>
+        <a href="galeria.html" class="font-title text-[17px] font-medium text-dark hover:text-primary transition">Galeria</a>
+        <a href="informacoes.html" class="font-title text-[17px] font-medium text-dark hover:text-primary transition">Informações</a>
+        <a href="contato.html" class="font-title text-[17px] font-medium text-dark hover:text-primary transition">Contato</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <a href="https://reservas.wyndhamnatalpitangui.com/" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex site-button butn-bg-shape !py-2.5 !px-6 !text-base">
+          <i class="fa-solid fa-calendar-check text-sm"></i> Reservar
+        </a>
+        <button type="button" data-drawer-open aria-label="Abrir menu" class="xl:hidden w-11 h-11 rounded-full bg-paleAqua text-primary flex items-center justify-center">
+          <i class="fa-solid fa-bars text-lg"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div id="mobile-drawer-backdrop" class="fixed inset-0 bg-dark/60 backdrop-blur-sm z-50 hidden"></div>
+  <aside id="mobile-drawer" class="fixed top-0 right-0 h-full w-80 max-w-[85vw] bg-white z-50 translate-x-full transition-transform duration-300 shadow-2xl flex flex-col">
+    <div class="p-6 bg-primary text-white flex items-center justify-between">
+      <div><span class="block font-title text-xl font-bold tracking-wider">WYNDHAM</span><span class="block text-[10px] tracking-[0.22em] uppercase text-paleAqua">Natal Pitangui Praia</span></div>
+      <button type="button" data-drawer-close aria-label="Fechar menu" class="w-9 h-9 rounded-full bg-white/15 flex items-center justify-center"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <nav class="p-6 flex-1 overflow-y-auto space-y-2">
+      <a href="index.html" class="block px-4 py-2.5 rounded-xl hover:bg-paleAqua/40 text-dark font-medium">Home</a>
+      <a href="o-hotel.html" class="block px-4 py-2.5 rounded-xl hover:bg-paleAqua/40 text-dark font-medium">O Hotel</a>
+      <a href="acomodacoes.html" class="block px-4 py-2.5 rounded-xl hover:bg-paleAqua/40 text-dark font-medium">Acomodações</a>
+      <a href="gastronomia.html" class="block px-4 py-2.5 rounded-xl bg-paleAqua/60 text-primary font-semibold">Gastronomia</a>
+      <a href="eventos.html" class="block px-4 py-2.5 rounded-xl hover:bg-paleAqua/40 text-dark font-medium">Eventos</a>
+      <a href="destino.html" class="block px-4 py-2.5 rounded-xl hover:bg-paleAqua/40 text-dark font-medium">Destino</a>
+      <a href="galeria.html" class="block px-4 py-2.5 rounded-xl hover:bg-paleAqua/40 text-dark font-medium">Galeria</a>
+      <a href="informacoes.html" class="block px-4 py-2.5 rounded-xl hover:bg-paleAqua/40 text-dark font-medium">Informações & FAQ</a>
+      <a href="contato.html" class="block px-4 py-2.5 rounded-xl hover:bg-paleAqua/40 text-dark font-medium">Contato</a>
+    </nav>
+    <div class="p-6 border-t border-primary/10 bg-eggshell">
+      <a href="https://reservas.wyndhamnatalpitangui.com/" target="_blank" rel="noopener noreferrer" class="site-button butn-bg-shape w-full !py-2.5">Reservar Agora</a>
+    </div>
+  </aside>
+
+  <!-- INNER BANNER -->
+  <section class="inner-banner py-16 lg:py-22 text-center">
+    <div class="relative z-10 max-w-4xl mx-auto px-5">
+      <p class="font-display text-2xl text-teal mb-1">Sabores do litoral & alta cozinha</p>
+      <h1 class="font-title text-5xl sm:text-6xl font-bold text-primary">Restaurante Acquarela</h1>
+      <div class="mt-4 inline-flex items-center gap-2.5 px-5 py-2 rounded-full bg-white/80 border border-primary/15 text-sm font-semibold text-primary shadow-sm">
+        <a href="index.html" class="hover:text-accent transition">Home</a>
+        <span class="text-accent">—</span>
+        <span>Gastronomia</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICE DETAIL 8/4 SPLIT LAYOUT (Travlla service-detail.html) -->
+  <section class="py-16 lg:py-22">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="grid lg:grid-cols-12 gap-10 items-start">
+
+        <!-- Main Column (8 cols) -->
+        <div class="lg:col-span-8 space-y-10">
+          <!-- Featured Dish Hero -->
+          <div class="rounded-[30px] overflow-hidden shadow-xl bg-white">
+            <img src="assets/images/prato-chef.jpg" alt="Prato autoral do Restaurante Acquarela" class="w-full h-[320px] sm:h-[420px] object-cover" />
+            <div class="p-7 sm:p-10 space-y-4">
+              <span class="inline-flex items-center gap-2 px-4 py-1 rounded-full bg-paleAqua text-primary text-xs font-bold">
+                <i class="fa-solid fa-award text-accent"></i> Aberto a Hóspedes e Visitantes
+              </span>
+              <h2 class="font-title text-3xl sm:text-4xl font-bold text-primary">
+                Experiência Gastronômica pelo <span class="text-accent">Chef Helbert Moura</span>
+              </h2>
+              <p class="text-body leading-relaxed">
+                Com mais de <strong>25 anos de experiência</strong> e sólida formação em cozinha clássica francesa, o Chef Helbert Moura assina o cardápio do Restaurante Acquarela valorizando produtores locais, frutos do mar frescos e ingredientes sazonais brasileiros com técnica e sofisticação.
+              </p>
+              <p class="text-body leading-relaxed">
+                Cada refeição é servida em um ambiente arejado e contemporâneo, com vista privilegiada para o mar de Pitangui — perfeito tanto para hóspedes quanto para quem visita o litoral norte potiguar.
+              </p>
+            </div>
+          </div>
+
+          <!-- Café da Manhã Card -->
+          <div class="trv-card p-7 sm:p-9 grid sm:grid-cols-12 gap-6 items-center">
+            <div class="sm:col-span-5 rounded-2xl overflow-hidden h-52">
+              <img src="assets/images/cafe-buffet.jpg" alt="Café da Manhã Buffet no Wyndham Natal Pitangui" class="w-full h-full object-cover" />
+            </div>
+            <div class="sm:col-span-7 space-y-3">
+              <p class="font-display text-xl text-teal">Autenticidade desde cedo</p>
+              <h3 class="font-title text-3xl font-bold text-primary">Café da Manhã Buffet</h3>
+              <p class="text-sm text-body leading-relaxed">
+                Servido diariamente das <strong>07h às 10h30</strong>, reúne frutas tropicais frescas, pães artesanais, bolos caseiros, delícias regionais nordestinas e preparos feitos na hora para começar o dia com energia frente ao oceano.
+              </p>
+            </div>
+          </div>
+
+          <!-- Feijoada aos Sábados & Day Use -->
+          <div id="feijoada" class="rounded-[30px] overflow-hidden bg-primary text-white shadow-2xl">
+            <div class="grid md:grid-cols-12">
+              <div class="md:col-span-5 relative min-h-[260px]">
+                <img src="assets/images/feijoada-dayuse.jpg" alt="Feijoada aos Sábados com Day Use" class="w-full h-full object-cover" />
+                <span class="absolute top-4 left-4 px-3.5 py-1 rounded-full bg-accent text-dark text-xs font-extrabold">Todo Sábado · 12h</span>
+              </div>
+              <div class="md:col-span-7 p-7 sm:p-9 space-y-4">
+                <p class="font-display text-2xl text-accent">Tradição & Lazer</p>
+                <h3 class="font-title text-3xl sm:text-4xl font-bold text-white">Feijoada aos Sábados & Day Use</h3>
+                <p class="text-sm text-paleAqua leading-relaxed">
+                  Todos os sábados, do meio-dia ao fim da tarde, o Acquarela serve uma feijoada completa preparada lentamente com carnes selecionadas, acompanhamentos tradicionais e <strong>batidinha de cortesia</strong>.
+                </p>
+                <ul class="space-y-2 text-sm text-white/95">
+                  <li><i class="fa-solid fa-check text-accent mr-2"></i>Salão frente mar a apenas 23 km do centro de Natal</li>
+                  <li><i class="fa-solid fa-check text-accent mr-2"></i>Música ao vivo durante toda a tarde</li>
+                  <li><i class="fa-solid fa-check text-accent mr-2"></i>Opção de <strong>Day Use</strong> (piscinas e estrutura) ou hospedagem</li>
+                </ul>
+                <div class="pt-2">
+                  <a href="https://wa.me/5584981301521?text=Ol%C3%A1!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20a%20Feijoada%20aos%20S%C3%A1bados%20e%20Day%20Use." target="_blank" rel="noopener noreferrer"
+                     class="site-button butn-bg-shape !py-3 !px-6 !text-sm">
+                    <i class="fa-brands fa-whatsapp text-base"></i> Reservar pela Central de Reservas
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sticky Sidebar (4 cols) -->
+        <aside class="lg:col-span-4 lg:sticky lg:top-24 space-y-6">
+          <!-- Horários Widget -->
+          <div class="bg-white border border-primary/15 rounded-[28px] p-7 shadow-lg space-y-5">
+            <h3 class="font-title text-2xl font-bold text-primary border-l-4 border-accent pl-3">Horários de Funcionamento</h3>
+            <div class="space-y-4 text-sm">
+              <div class="flex items-center justify-between pb-3 border-b border-dashed border-primary/25">
+                <span class="font-semibold text-dark"><i class="fa-solid fa-mug-saucer text-accent mr-2"></i>Café da Manhã</span>
+                <span class="font-bold text-primary">07h às 10h30</span>
+              </div>
+              <div class="flex items-center justify-between pb-3 border-b border-dashed border-primary/25">
+                <span class="font-semibold text-dark"><i class="fa-solid fa-utensils text-accent mr-2"></i>Almoço</span>
+                <span class="font-bold text-primary">12h30 às 15h</span>
+              </div>
+              <div class="flex items-center justify-between pb-3 border-b border-dashed border-primary/25">
+                <span class="font-semibold text-dark"><i class="fa-solid fa-wine-glass text-accent mr-2"></i>Jantar</span>
+                <span class="font-bold text-primary">19h30 às 22h</span>
+              </div>
+              <div class="flex items-center justify-between">
+                <span class="font-semibold text-dark"><i class="fa-solid fa-music text-accent mr-2"></i>Feijoada</span>
+                <span class="font-bold text-teal">Sábados · 12h</span>
+              </div>
+            </div>
+            <p class="text-xs text-body bg-bodyBg rounded-2xl p-3.5">
+              <i class="fa-solid fa-location-dot text-primary mr-1"></i> Av. Rocco Rosso, S/N — Praia de Pitangui, Extremoz/RN. Aberto ao público geral.
+            </p>
+          </div>
+
+          <!-- WhatsApp CTA Card -->
+          <div class="bg-eggshell border border-accent/40 rounded-[28px] p-7 space-y-4 shadow-md">
+            <p class="font-display text-2xl text-primary">Reserve sua Mesa</p>
+            <p class="text-sm text-body">
+              Quer reservar para a Feijoada de sábado, Day Use ou um jantar especial à beira-mar? Fale direto com nossa equipe.
+            </p>
+            <a href="https://wa.me/5584981301521" target="_blank" rel="noopener noreferrer" class="site-button btn-primary-pill w-full !py-3 !text-sm">
+              <i class="fa-brands fa-whatsapp text-base"></i> (84) 98130-1521
+            </a>
+          </div>
+        </aside>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-eggshell text-primary border-t border-primary/15 pt-14 pb-8">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-body">
+      <p>© 2026 Wyndham Natal Pitangui Praia · WHR HOTELARIA SPE LTDA - CNPJ 37.352.869/0003-77</p>
+      <div class="flex gap-4 font-semibold text-primary">
+        <a href="acomodacoes.html" class="hover:text-accent">Acomodações</a>
+        <a href="informacoes.html" class="hover:text-accent">FAQ</a>
+        <a href="contato.html" class="hover:text-accent">Contato</a>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/5584981301521" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"
+     class="fixed bottom-6 right-6 z-40 w-14 h-14 rounded-full bg-[#25D366] text-white shadow-2xl flex items-center justify-center text-2xl hover:scale-110 transition">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

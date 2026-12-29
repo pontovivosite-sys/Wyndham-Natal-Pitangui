@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Destino | Praia de Pitangui & Litoral Norte | Wyndham Natal Pitangui</title>
+  <meta name="description" content="Explore a Praia de Pitangui, Lagoa de Pitangui, Dunas de Genipabu, Maracajaú, Perobas e São Miguel do Gostoso a partir do Wyndham Natal Pitangui." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Afacad:wght@400;500;600;700&family=Figtree:wght@400;500;600;700&family=Inter:wght@400;500;600&family=Kaushan+Script&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: "#006DB7",
+            primaryDark: "#004E89",
+            teal: "#0097B2",
+            accent: "#FFAA0D",
+            bodyBg: "#EDF9FC",
+            paleAqua: "#D7EEF4",
+            eggshell: "#FFF8EB",
+            body: "#2C5364",
+            dark: "#06283D",
+          },
+          fontFamily: {
+            display: ['"Kaushan Script"', "cursive"],
+            title: ['"Afacad"', "sans-serif"],
+            sans: ['"Figtree"', "sans-serif"],
+          },
+        },
+      },
+    };
+  </script>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body class="bg-bodyBg text-body antialiased">
+
+  <!-- INNER HEADER -->
+  <header class="site-header-inner py-3.5">
+    <div class="max-w-7xl mx-auto px-5 lg:px-8 flex items-center justify-between gap-4">
+      <a href="index.html" class="flex items-center gap-3 shrink-0">
+        <span class="w-10 h-10 rounded-2xl bg-primary text-accent text-xl font-bold flex items-center justify-center shadow-sm">W</span>
+        <div class="leading-tight">
+          <span class="block font-title text-xl lg:text-2xl font-bold tracking-wider text-primary">WYNDHAM</span>
+          <span class="block text-[10px] tracking-[0.22em] uppercase text-teal">Natal Pitangui Praia</span>
+        </div>
+      </a>
+      <nav class="hidden xl:flex items-center gap-6">
+        <a href="index.html" class="font-title text-[17px] font-medium text-dark hover:text-primary transition">Home</a>
+        <a href="o-hotel.html" class="font-title text-[17px] font-medium text-dark hover:text-primary transition">O Hotel</a>
+        <a href="acomodacoes.html" class="font-title text-[17px] font-medium text-dark hover:text-primary transition">Acomodações</a>
+        <a href="gastronomia.html" class="font-title text-[17px] font-medium text-dark hover:text-primary transition">Gastronomia</a>
+        <a href="eventos.html" class="font-title text-[17px] font-medium text-dark hover:text-primary transition">Eventos</a>
+        <a href="destino.html" class="font-title text-[17px] font-bold text-primary">Destino</a>
+        <a href="galeria.html" class="font-title text-[17px] font-medium text-dark hover:text-primary transition">Galeria</a>
+        <a href="informacoes.html" class="font-title text-[17px] font-medium text-dark hover:text-primary transition">Informações</a>
+        <a href="contato.html" class="font-title text-[17px] font-medium text-dark hover:text-primary transition">Contato</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <a href="https://reservas.wyndhamnatalpitangui.com/" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex site-button butn-bg-shape !py-2.5 !px-6 !text-base">
+          <i class="fa-solid fa-calendar-check text-sm"></i> Reservar
+        </a>
+        <button type="button" data-drawer-open aria-label="Abrir menu" class="xl:hidden w-11 h-11 rounded-full bg-paleAqua text-primary flex items-center justify-center">
+          <i class="fa-solid fa-bars text-lg"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div id="mobile-drawer-backdrop" class="fixed inset-0 bg-dark/60 backdrop-blur-sm z-50 hidden"></div>
+  <aside id="mobile-drawer" class="fixed top-0 right-0 h-full w-80 max-w-[85vw] bg-white z-50 translate-x-full transition-transform duration-300 shadow-2xl flex flex-col">
+    <div class="p-6 bg-primary text-white flex items-center justify-between">
+      <div><span class="block font-title text-xl font-bold tracking-wider">WYNDHAM</span><span class="block text-[10px] tracking-[0.22em] uppercase text-paleAqua">Natal Pitangui Praia</span></div>
+      <button type="button" data-drawer-close aria-label="Fechar menu" class="w-9 h-9 rounded-full bg-white/15 flex items-center justify-center"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <nav class="p-6 flex-1 overflow-y-auto space-y-2">
+      <a href="index.html" class="block px-4 py-2.5 rounded-xl hover:bg-paleAqua/40 text-dark font-medium">Home</a>
+      <a href="o-hotel.html" class="block px-4 py-2.5 rounded-xl hover:bg-paleAqua/40 text-dark font-medium">O Hotel</a>
+      <a href="acomodacoes.html" class="block px-4 py-2.5 rounded-xl hover:bg-paleAqua/40 text-dark font-medium">Acomodações</a>
+      <a href="gastronomia.html" class="block px-4 py-2.5 rounded-xl hover:bg-paleAqua/40 text-dark font-medium">Gastronomia</a>
+      <a href="eventos.html" class="block px-4 py-2.5 rounded-xl hover:bg-paleAqua/40 text-dark font-medium">Eventos</a>
+      <a href="destino.html" class="block px-4 py-2.5 rounded-xl bg-paleAqua/60 text-primary font-semibold">Destino</a>
+      <a href="galeria.html" class="block px-4 py-2.5 rounded-xl hover:bg-paleAqua/40 text-dark font-medium">Galeria</a>
+      <a href="informacoes.html" class="block px-4 py-2.5 rounded-xl hover:bg-paleAqua/40 text-dark font-medium">Informações & FAQ</a>
+      <a href="contato.html" class="block px-4 py-2.5 rounded-xl hover:bg-paleAqua/40 text-dark font-medium">Contato</a>
+    </nav>
+    <div class="p-6 border-t border-primary/10 bg-eggshell">
+      <a href="https://reservas.wyndhamnatalpitangui.com/" target="_blank" rel="noopener noreferrer" class="site-button butn-bg-shape w-full !py-2.5">Reservar Agora</a>
+    </div>
+  </aside>
+
+  <!-- INNER BANNER -->
+  <section class="inner-banner py-16 lg:py-22 text-center">
+    <div class="relative z-10 max-w-4xl mx-auto px-5">
+      <p class="font-display text-2xl text-teal mb-1">O seu portal para o paraíso das dunas e lagoas</p>
+      <h1 class="font-title text-5xl sm:text-6xl font-bold text-primary">Destino Pitangui</h1>
+      <div class="mt-4 inline-flex items-center gap-2.5 px-5 py-2 rounded-full bg-white/80 border border-primary/15 text-sm font-semibold text-primary shadow-sm">
+        <a href="index.html" class="hover:text-accent transition">Home</a>
+        <span class="text-accent">—</span>
+        <span>Destino</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- DESTINATION 8/4 GRID (Travlla destination-1-left.html) -->
+  <section class="py-16 lg:py-22">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="grid lg:grid-cols-12 gap-8 items-start">
+
+        <!-- Left 2-Col Tall Destination Cards (8 cols) -->
+        <div class="lg:col-span-8 grid sm:grid-cols-2 gap-7">
+          <!-- 1. Praia de Pitangui -->
+          <article class="group relative rounded-[28px] overflow-hidden h-[380px] shadow-xl">
+            <img src="assets/images/praia-coqueiros.jpg" alt="Praia de Pitangui" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+            <div class="absolute bottom-4 left-4 right-4 bg-white group-hover:bg-primary rounded-[22px] p-5 shadow-lg transition duration-300">
+              <span class="text-xs font-bold uppercase tracking-wider text-teal group-hover:text-accent">Em frente ao hotel</span>
+              <h3 class="font-title text-2xl font-bold text-primary group-hover:text-white transition">Praia de Pitangui</h3>
+              <p class="text-xs text-body group-hover:text-paleAqua mt-1 transition">Águas mornas, faixa de areia preservada e clima tranquilo para caminhadas e banhos de mar.</p>
+            </div>
+          </article>
+
+          <!-- 2. Lagoa de Pitangui -->
+          <article class="group relative rounded-[28px] overflow-hidden h-[380px] shadow-xl">
+            <img src="assets/images/destino-lagoa.jpg" alt="Lagoa de Pitangui" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+            <div class="absolute bottom-4 left-4 right-4 bg-white group-hover:bg-primary rounded-[22px] p-5 shadow-lg transition duration-300">
+              <span class="text-xs font-bold uppercase tracking-wider text-teal group-hover:text-accent">A poucos minutos</span>
+              <h3 class="font-title text-2xl font-bold text-primary group-hover:text-white transition">Lagoa de Pitangui</h3>
+              <p class="text-xs text-body group-hover:text-paleAqua mt-1 transition">Águas doces cristalinas cercadas por dunas e coqueiros, famosa pelas redes dentro d'água.</p>
+            </div>
+          </article>
+
+          <!-- 3. Genipabu -->
+          <article class="group relative rounded-[28px] overflow-hidden h-[380px] shadow-xl">
+            <img src="assets/images/destino-buggy-sunset.jpg" alt="Praia e Dunas de Genipabu" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+            <div class="absolute bottom-4 left-4 right-4 bg-white group-hover:bg-primary rounded-[22px] p-5 shadow-lg transition duration-300">
+              <span class="text-xs font-bold uppercase tracking-wider text-teal group-hover:text-accent">Clássico do RN</span>
+              <h3 class="font-title text-2xl font-bold text-primary group-hover:text-white transition">Praia & Dunas de Genipabu</h3>
+              <p class="text-xs text-body group-hover:text-paleAqua mt-1 transition">Cartão-postal do Rio Grande do Norte com passeios de buggy com ou sem emoção nas dunas móveis.</p>
+            </div>
+          </article>
+
+          <!-- 4. Maracajaú & Perobas -->
+          <article class="group relative rounded-[28px] overflow-hidden h-[380px] shadow-xl">
+            <img src="assets/images/destino-natal.jpg" alt="Praias de Maracajaú e Perobas" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+            <div class="absolute bottom-4 left-4 right-4 bg-white group-hover:bg-primary rounded-[22px] p-5 shadow-lg transition duration-300">
+              <span class="text-xs font-bold uppercase tracking-wider text-teal group-hover:text-accent">Piscinas Naturais</span>
+              <h3 class="font-title text-2xl font-bold text-primary group-hover:text-white transition">Maracajaú & Perobas</h3>
+              <p class="text-xs text-body group-hover:text-paleAqua mt-1 transition">Os famosos Parrachos de águas transparentes ideais para mergulho com snorkel e passeio de lancha.</p>
+            </div>
+          </article>
+
+          <!-- 5. São Miguel do Gostoso -->
+          <article class="sm:col-span-2 group relative rounded-[28px] overflow-hidden h-[320px] shadow-xl">
+            <img src="assets/images/destino-kitesurf.jpg" alt="São Miguel do Gostoso" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+            <div class="absolute bottom-4 left-4 right-4 bg-white group-hover:bg-primary rounded-[22px] p-5 shadow-lg transition duration-300">
+              <span class="text-xs font-bold uppercase tracking-wider text-teal group-hover:text-accent">Roteiro Litoral Norte</span>
+              <h3 class="font-title text-2xl font-bold text-primary group-hover:text-white transition">Praia de São Miguel do Gostoso</h3>
+              <p class="text-xs text-body group-hover:text-paleAqua mt-1 transition">Vila charmosa reconhecida pelos ventos ideais para kitesurf, praias paradisíacas e pôr do sol inesquecível na Ponta do Santo Cristo.</p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Right Sticky Sidebar (4 cols) -->
+        <aside class="lg:col-span-4 lg:sticky lg:top-24 space-y-6">
+          <div class="bg-white border border-primary/15 rounded-[28px] p-7 shadow-lg space-y-4">
+            <h3 class="font-title text-2xl font-bold text-primary border-l-4 border-accent pl-3">Por que Pitangui?</h3>
+            <p class="text-sm text-body leading-relaxed">
+              Estar no Wyndham Natal Pitangui significa ficar a <strong>23 km do centro de Natal</strong> e na porta de entrada dos passeios mais procurados do Litoral Norte potiguar.
+            </p>
+            <ul class="space-y-2.5 text-sm text-body pt-2">
+              <li><i class="fa-solid fa-compass text-accent mr-2"></i>Passeios de buggy pelas dunas e lagoas</li>
+              <li><i class="fa-solid fa-fish text-accent mr-2"></i>Culinária nordestina e frutos do mar frescos</li>
+              <li><i class="fa-solid fa-sun text-accent mr-2"></i>Sol quase o ano inteiro e águas mornas</li>
+              <li><i class="fa-solid fa-car text-accent mr-2"></i>Estacionamento gratuito no hotel</li>
+            </ul>
+          </div>
+
+          <div class="bg-primary text-white rounded-[28px] p-7 space-y-4 shadow-xl">
+            <p class="font-display text-2xl text-accent">Planeje sua Viagem</p>
+            <h4 class="font-title text-2xl font-bold">Garanta sua suíte pé na areia</h4>
+            <p class="text-xs text-paleAqua leading-relaxed">
+              Consulte disponibilidade para as suas datas direto no motor oficial de reservas.
+            </p>
+            <a href="https://reservas.wyndhamnatalpitangui.com/" target="_blank" rel="noopener noreferrer" class="site-button butn-bg-shape w-full !py-3 !text-sm">
+              Consultar Tarifas
+            </a>
+          </div>
+        </aside>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-eggshell text-primary border-t border-primary/15 pt-12 pb-8">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-body">
+      <p>© 2026 Wyndham Natal Pitangui Praia · WHR HOTELARIA SPE LTDA - CNPJ 37.352.869/0003-77</p>
+      <div class="flex gap-4 font-semibold text-primary">
+        <a href="acomodacoes.html" class="hover:text-accent">Acomodações</a>
+        <a href="galeria.html" class="hover:text-accent">Galeria</a>
+        <a href="contato.html" class="hover:text-accent">Contato</a>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/5584981301521" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"
+     class="fixed bottom-6 right-6 z-40 w-14 h-14 rounded-full bg-[#25D366] text-white shadow-2xl flex items-center justify-center text-2xl hover:scale-110 transition">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
